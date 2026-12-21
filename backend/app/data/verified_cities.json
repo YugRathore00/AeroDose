@@ -1,0 +1,3775 @@
+{
+  "generated_at_utc": "2026-12-18T15:19:27Z",
+  "stale_threshold_minutes": 180,
+  "search_radius_meters": 25000,
+  "eligible_city_count": 9,
+  "cities": [
+    {
+      "city": "Delhi",
+      "country": "India",
+      "region": "South Asia",
+      "coordinates": {
+        "latitude": 28.6139,
+        "longitude": 77.209
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 48,
+      "stations": [
+        {
+          "location_id": 17,
+          "name": "R K Puram, Delhi - DPCC",
+          "latitude": 28.563262,
+          "longitude": 77.186937,
+          "distance_meters": 6012.85150593,
+          "pm25_sensor_id": 12234787,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:30:00Z"
+        },
+        {
+          "location_id": 50,
+          "name": "Punjabi Bagh, Delhi - DPCC",
+          "latitude": 28.674045,
+          "longitude": 77.131023,
+          "distance_meters": 10127.05986595,
+          "pm25_sensor_id": 12234796,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 235,
+          "name": "Anand Vihar, New Delhi - DPCC",
+          "latitude": 28.646835,
+          "longitude": 77.316032,
+          "distance_meters": 11084.23398086,
+          "pm25_sensor_id": 12235610,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:15:00Z"
+        },
+        {
+          "location_id": 5404,
+          "name": "Pusa, Delhi - IMD",
+          "latitude": 28.639645,
+          "longitude": 77.146263,
+          "distance_meters": 6765.93018927,
+          "pm25_sensor_id": 12234702,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 5541,
+          "name": "Burari Crossing, New Delhi - IMD",
+          "latitude": 28.7256504,
+          "longitude": 77.2011573,
+          "distance_meters": 12409.03639544,
+          "pm25_sensor_id": 12234684,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:45:00Z"
+        },
+        {
+          "location_id": 5570,
+          "name": "Aya Nagar, New Delhi - IMD",
+          "latitude": 28.474261,
+          "longitude": 77.131606,
+          "distance_meters": 17229.94669809,
+          "pm25_sensor_id": 12234708,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:45:00Z"
+        },
+        {
+          "location_id": 5586,
+          "name": "Sirifort, Delhi - CPCB",
+          "latitude": 28.5504249,
+          "longitude": 77.2159377,
+          "distance_meters": 7067.53938351,
+          "pm25_sensor_id": 12234769,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 5598,
+          "name": "Sector - 125, Noida, UP - UPPCB",
+          "latitude": 28.5447608,
+          "longitude": 77.3231257,
+          "distance_meters": 13541.53240718,
+          "pm25_sensor_id": 12235187,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 5610,
+          "name": "North Campus, DU, Delhi - IMD",
+          "latitude": 28.6573814,
+          "longitude": 77.1585447,
+          "distance_meters": 6896.52256556,
+          "pm25_sensor_id": 12234690,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 5613,
+          "name": "ITO, New Delhi - CPCB",
+          "latitude": 28.628624,
+          "longitude": 77.24106,
+          "distance_meters": 3534.4722098,
+          "pm25_sensor_id": 12234753,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 5616,
+          "name": "Sector - 62, Noida, UP - IMD",
+          "latitude": 28.6245479,
+          "longitude": 77.3577104,
+          "distance_meters": 14590.76493685,
+          "pm25_sensor_id": 12234720,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 5622,
+          "name": "NSIT Dwarka, Delhi - CPCB",
+          "latitude": 28.60909,
+          "longitude": 77.0325413,
+          "distance_meters": 17266.07111518,
+          "pm25_sensor_id": 12234744,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 5626,
+          "name": "DTU, New Delhi - CPCB",
+          "latitude": 28.7500499,
+          "longitude": 77.1112615,
+          "distance_meters": 17859.05633393,
+          "pm25_sensor_id": 12234760,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 5627,
+          "name": "CRRI Mathura Road, New Delhi - IMD",
+          "latitude": 28.5512005,
+          "longitude": 77.2735737,
+          "distance_meters": 9391.12606595,
+          "pm25_sensor_id": 12234678,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:45:00Z"
+        },
+        {
+          "location_id": 5630,
+          "name": "Shadipur, Delhi - CPCB",
+          "latitude": 28.6514781,
+          "longitude": 77.1473105,
+          "distance_meters": 7330.16755155,
+          "pm25_sensor_id": 12234726,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:45:00Z"
+        },
+        {
+          "location_id": 5634,
+          "name": "Lodhi Road, New Delhi - IMD",
+          "latitude": 28.5918245,
+          "longitude": 77.2273074,
+          "distance_meters": 3031.87340972,
+          "pm25_sensor_id": 12234714,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 5650,
+          "name": "IGI Airport (T3), Delhi - IMD",
+          "latitude": 28.5627763,
+          "longitude": 77.1180053,
+          "distance_meters": 10551.63564136,
+          "pm25_sensor_id": 12234696,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 5665,
+          "name": "Vasundhara, Ghaziabad - UPPCB",
+          "latitude": 28.6603346,
+          "longitude": 77.3572563,
+          "distance_meters": 15382.50902372,
+          "pm25_sensor_id": 12235160,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 6356,
+          "name": "Pusa, Delhi - DPCC",
+          "latitude": 28.639645,
+          "longitude": 77.146262,
+          "distance_meters": 6766.01885543,
+          "pm25_sensor_id": 12235321,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 6358,
+          "name": "Mandir Marg, New Delhi - DPCC",
+          "latitude": 28.636429,
+          "longitude": 77.201067,
+          "distance_meters": 2614.61403452,
+          "pm25_sensor_id": 12234778,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6359,
+          "name": "IHBAS, Dilshad Garden,New Delhi - CPCB",
+          "latitude": 28.6811736,
+          "longitude": 77.3025234,
+          "distance_meters": 11798.11750826,
+          "pm25_sensor_id": 12234735,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6929,
+          "name": "Major Dhyan Chand National Stadium, Delhi - DPCC",
+          "latitude": 28.611281,
+          "longitude": 77.237738,
+          "distance_meters": 2825.52525083,
+          "pm25_sensor_id": 12235047,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6931,
+          "name": "Dwarka-Sector 8, Delhi - DPCC",
+          "latitude": 28.5710274,
+          "longitude": 77.0719006,
+          "distance_meters": 14227.74199231,
+          "pm25_sensor_id": 12235020,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6932,
+          "name": "Alipur, Delhi - DPCC",
+          "latitude": 28.815329,
+          "longitude": 77.15301,
+          "distance_meters": 22985.08120961,
+          "pm25_sensor_id": 12235698,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6934,
+          "name": "Dr. Karni Singh Shooting Range, Delhi - DPCC",
+          "latitude": 28.498571,
+          "longitude": 77.26484,
+          "distance_meters": 13900.6763242,
+          "pm25_sensor_id": 12235011,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6938,
+          "name": "Vivek Vihar, Delhi - DPCC",
+          "latitude": 28.672342,
+          "longitude": 77.31526,
+          "distance_meters": 12242.91664073,
+          "pm25_sensor_id": 12235133,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 6957,
+          "name": "Jawaharlal Nehru Stadium, Delhi - DPCC",
+          "latitude": 28.58028,
+          "longitude": 77.233829,
+          "distance_meters": 4447.68463426,
+          "pm25_sensor_id": 12235038,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6960,
+          "name": "Patparganj, Delhi - DPCC",
+          "latitude": 28.623748,
+          "longitude": 77.287205,
+          "distance_meters": 7725.48579597,
+          "pm25_sensor_id": 12235101,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 6980,
+          "name": "Sector-1, Noida - UPPCB",
+          "latitude": 28.589247,
+          "longitude": 77.321962,
+          "distance_meters": 11381.65633832,
+          "pm25_sensor_id": 12235951,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 6986,
+          "name": "Knowledge Park - V, Greater Noida - UPPCB",
+          "latitude": 28.557054,
+          "longitude": 77.453663,
+          "distance_meters": 24749.48981625,
+          "pm25_sensor_id": 12235935,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6988,
+          "name": "Sector-116, Noida - UPPCB",
+          "latitude": 28.56923,
+          "longitude": 77.393848,
+          "distance_meters": 18747.23443647,
+          "pm25_sensor_id": 12235942,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:30:00Z"
+        },
+        {
+          "location_id": 7005,
+          "name": "Loni, Ghaziabad - UPPCB",
+          "latitude": 28.757294,
+          "longitude": 77.278792,
+          "distance_meters": 17294.35750687,
+          "pm25_sensor_id": 12235787,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 8118,
+          "name": "New Delhi",
+          "latitude": 28.63576,
+          "longitude": 77.22445,
+          "distance_meters": 2855.21754908,
+          "pm25_sensor_id": 23534,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 8235,
+          "name": "Jahangirpuri, Delhi - DPCC",
+          "latitude": 28.73282,
+          "longitude": 77.170633,
+          "distance_meters": 13703.08615242,
+          "pm25_sensor_id": 12235029,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 8239,
+          "name": "Okhla Phase-2, Delhi - DPCC",
+          "latitude": 28.530785,
+          "longitude": 77.271255,
+          "distance_meters": 11043.13595247,
+          "pm25_sensor_id": 12235074,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 8365,
+          "name": "Nehru Nagar, Delhi - DPCC",
+          "latitude": 28.56789,
+          "longitude": 77.250515,
+          "distance_meters": 6518.7439915,
+          "pm25_sensor_id": 12235083,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 8472,
+          "name": "Bawana, Delhi - DPCC",
+          "latitude": 28.7762,
+          "longitude": 77.051074,
+          "distance_meters": 23701.09341552,
+          "pm25_sensor_id": 12235294,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 8475,
+          "name": "Sonia Vihar, Delhi - DPCC",
+          "latitude": 28.710508,
+          "longitude": 77.249485,
+          "distance_meters": 11415.07927548,
+          "pm25_sensor_id": 12235110,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 8915,
+          "name": "Wazirpur, Delhi - DPCC",
+          "latitude": 28.699793,
+          "longitude": 77.165453,
+          "distance_meters": 10428.06164817,
+          "pm25_sensor_id": 12235124,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 8917,
+          "name": "Ashok Vihar, Delhi - DPCC",
+          "latitude": 28.695381,
+          "longitude": 77.181665,
+          "distance_meters": 9417.63992088,
+          "pm25_sensor_id": 12235002,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 10484,
+          "name": "Sri Aurobindo Marg, Delhi - DPCC",
+          "latitude": 28.531346,
+          "longitude": 77.190156,
+          "distance_meters": 9333.25941224,
+          "pm25_sensor_id": 12235312,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 10486,
+          "name": "Mundka, Delhi - DPCC",
+          "latitude": 28.684678,
+          "longitude": 77.076574,
+          "distance_meters": 15137.76620862,
+          "pm25_sensor_id": 12235303,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 10820,
+          "name": "Sector 30, Faridabad - HSPCB",
+          "latitude": 28.4417,
+          "longitude": 77.3217,
+          "distance_meters": 22043.18352807,
+          "pm25_sensor_id": 12236236,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 10831,
+          "name": "Rohini, Delhi - DPCC",
+          "latitude": 28.732528,
+          "longitude": 77.11992,
+          "distance_meters": 15769.31072171,
+          "pm25_sensor_id": 12235092,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:30:00Z"
+        },
+        {
+          "location_id": 10900,
+          "name": "Teri Gram, Gurugram - HSPCB",
+          "latitude": 28.4275,
+          "longitude": 77.1465,
+          "distance_meters": 21545.15654832,
+          "pm25_sensor_id": 12236251,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 10921,
+          "name": "NISE Gwal Pahari, Gurugram - IMD",
+          "latitude": 28.422681,
+          "longitude": 77.148944,
+          "distance_meters": 21992.65183227,
+          "pm25_sensor_id": 12235707,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 11603,
+          "name": "Chandni Chowk, Delhi - IITM",
+          "latitude": 28.656756,
+          "longitude": 77.227234,
+          "distance_meters": 5073.32071498,
+          "pm25_sensor_id": 12236361,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:45:00Z"
+        },
+        {
+          "location_id": 11607,
+          "name": "Lodhi Road, Delhi - IITM",
+          "latitude": 28.588333,
+          "longitude": 77.221667,
+          "distance_meters": 3092.59786613,
+          "pm25_sensor_id": 12236376,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Bengaluru",
+      "country": "India",
+      "region": "South Asia",
+      "coordinates": {
+        "latitude": 12.9716,
+        "longitude": 77.5946
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 6,
+      "stations": [
+        {
+          "location_id": 5548,
+          "name": "BTM Layout, Bengaluru - CPCB",
+          "latitude": 12.9135218,
+          "longitude": 77.5950804,
+          "distance_meters": 6425.4026531,
+          "pm25_sensor_id": 12235361,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6973,
+          "name": "Jayanagar 5th Block, Bengaluru - KSPCB",
+          "latitude": 12.920984,
+          "longitude": 77.584908,
+          "distance_meters": 5697.54897233,
+          "pm25_sensor_id": 12235267,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6974,
+          "name": "Bapuji Nagar, Bengaluru - KSPCB",
+          "latitude": 12.951913,
+          "longitude": 77.539784,
+          "distance_meters": 6333.84867243,
+          "pm25_sensor_id": 12235240,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6983,
+          "name": "Hombegowda Nagar, Bengaluru - KSPCB",
+          "latitude": 12.938539,
+          "longitude": 77.5901,
+          "distance_meters": 3689.98907492,
+          "pm25_sensor_id": 12235258,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 6984,
+          "name": "Hebbal, Bengaluru - KSPCB",
+          "latitude": 13.029152,
+          "longitude": 77.585901,
+          "distance_meters": 6436.56338043,
+          "pm25_sensor_id": 12235249,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:15:00Z"
+        },
+        {
+          "location_id": 3409393,
+          "name": "Shivapura_Peenya, Bengaluru - KSPCB",
+          "latitude": 13.0246342,
+          "longitude": 77.5080115,
+          "distance_meters": 11075.36857428,
+          "pm25_sensor_id": 12237645,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:15:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Tokyo",
+      "country": "Japan",
+      "region": "East Asia",
+      "coordinates": {
+        "latitude": 35.6762,
+        "longitude": 139.6503
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 114,
+      "stations": [
+        {
+          "location_id": 1214487,
+          "name": "\u4e09\u9df9\u5e02\u4e0b\u9023\u96c0\uff17\u4e01\u76ee\uff11\uff15\u756a\uff14\u53f7",
+          "latitude": 35.688889,
+          "longitude": 139.563889,
+          "distance_meters": 7947.92874876,
+          "pm25_sensor_id": 6518561,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214509,
+          "name": "\u4e16\u7530\u8c37\u533a\u7c95\u8c37\uff12\uff0d\uff11\uff19",
+          "latitude": 35.661111,
+          "longitude": 139.616667,
+          "distance_meters": 3474.98654654,
+          "pm25_sensor_id": 6520423,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214510,
+          "name": "\u4e2d\u592e\u533a\u65b0\u5ddd\u4e00\u4e01\u76ee\uff13\u756a\uff11\u53f7",
+          "latitude": 35.675,
+          "longitude": 139.786111,
+          "distance_meters": 12295.89388008,
+          "pm25_sensor_id": 6516386,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214511,
+          "name": "\u4e2d\u592e\u533a\u6674\u6d77\u4e09\u4e01\u76ee\uff16\u756a\uff11\u53f7",
+          "latitude": 35.652778,
+          "longitude": 139.783333,
+          "distance_meters": 12322.49070466,
+          "pm25_sensor_id": 6520768,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214514,
+          "name": "\u4e2d\u91ce\u533a\u4e2d\u592e2-18-21",
+          "latitude": 35.700278,
+          "longitude": 139.682778,
+          "distance_meters": 3972.35637978,
+          "pm25_sensor_id": 6520559,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214515,
+          "name": "\u4e2d\u91ce\u533a\u82e5\u5bae\u4e09\u4e01\u76ee53\u756a",
+          "latitude": 35.716667,
+          "longitude": 139.647222,
+          "distance_meters": 4498.58475883,
+          "pm25_sensor_id": 6518459,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214656,
+          "name": "\u516b\u6f6e\u5e02\u4e2d\u592e\uff11\uff0d\uff12\uff0d\uff11",
+          "latitude": 35.819444,
+          "longitude": 139.8425,
+          "distance_meters": 23554.69795896,
+          "pm25_sensor_id": 6520247,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214712,
+          "name": "\u5317\u533a\u738b\u5b50\uff15\u4e01\u76ee\uff12\uff19\u756a",
+          "latitude": 35.763889,
+          "longitude": 139.738889,
+          "distance_meters": 12606.04408798,
+          "pm25_sensor_id": 6518123,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214721,
+          "name": "\u5343\u4ee3\u7530\u533a\u65e5\u6bd4\u8c37\u516c\u5712",
+          "latitude": 35.672222,
+          "longitude": 139.761111,
+          "distance_meters": 10041.76427924,
+          "pm25_sensor_id": 6515093,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214722,
+          "name": "\u5343\u4ee3\u7530\u533a\u795e\u7530\u53f8\u753a\uff12\u4e01\u76ee\uff12\u756a\u5730",
+          "latitude": 35.688889,
+          "longitude": 139.772222,
+          "distance_meters": 11126.25908773,
+          "pm25_sensor_id": 6520155,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214767,
+          "name": "\u53f0\u6771\u533a\u4e09\u30ce\u8f2a\uff12\uff0d\uff15\u5730\u5148",
+          "latitude": 35.725,
+          "longitude": 139.797222,
+          "distance_meters": 14357.05909142,
+          "pm25_sensor_id": 6515094,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214815,
+          "name": "\u548c\u5149\u5e02\u65b0\u5009\uff11\uff0d\uff13\uff11\uff0d\uff11\uff10",
+          "latitude": 35.776389,
+          "longitude": 139.617778,
+          "distance_meters": 11499.18564731,
+          "pm25_sensor_id": 6520834,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214816,
+          "name": "\u548c\u5149\u5e02\u8acf\u8a2a\uff13\uff0d\uff12\uff10",
+          "latitude": 35.774722,
+          "longitude": 139.621389,
+          "distance_meters": 11239.99894189,
+          "pm25_sensor_id": 6520476,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214830,
+          "name": "\u54c1\u5ddd\u533a\u516b\u6f6e\uff15\uff0d\uff11\uff11\uff0d\uff11\uff17",
+          "latitude": 35.597222,
+          "longitude": 139.755556,
+          "distance_meters": 12948.97849779,
+          "pm25_sensor_id": 6515670,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214832,
+          "name": "\u54c1\u5ddd\u533a\u897f\u4e94\u53cd\u7530\uff17\uff0d\uff12\uff15\uff0d\uff11",
+          "latitude": 35.616667,
+          "longitude": 139.722222,
+          "distance_meters": 9276.69493907,
+          "pm25_sensor_id": 6517887,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214833,
+          "name": "\u54c1\u5ddd\u533a\u8c4a\u753a\uff12\uff0d\uff11\uff0d\uff12\uff10",
+          "latitude": 35.608333,
+          "longitude": 139.725,
+          "distance_meters": 10122.90217078,
+          "pm25_sensor_id": 6516135,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214854,
+          "name": "\u56fd\u7acb\u5e02\u8c37\u4fdd\uff16\uff12\uff10\uff18",
+          "latitude": 35.677778,
+          "longitude": 139.436111,
+          "distance_meters": 19391.30272688,
+          "pm25_sensor_id": 6515657,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214884,
+          "name": "\u58a8\u7530\u533a\u6771\u5411\u5cf6\uff11\uff0d\uff13\uff14",
+          "latitude": 35.716667,
+          "longitude": 139.816667,
+          "distance_meters": 15712.703961,
+          "pm25_sensor_id": 6518218,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214887,
+          "name": "\u591a\u6469\u5e02\u611b\u5b95\uff11\uff0d\uff16\uff15\uff0d\uff11",
+          "latitude": 35.630556,
+          "longitude": 139.436111,
+          "distance_meters": 20046.46409763,
+          "pm25_sensor_id": 6517783,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214929,
+          "name": "\u5927\u7530\u533a\u4e2d\u99ac\u8fbc\uff12\uff0d\uff11\uff17\u5148",
+          "latitude": 35.591667,
+          "longitude": 139.713889,
+          "distance_meters": 11006.50917846,
+          "pm25_sensor_id": 6520414,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214930,
+          "name": "\u5927\u7530\u533a\u5343\u9ce5\uff13\u4e01\u76ee\uff13\uff0d\uff13\uff11\u5148",
+          "latitude": 35.573056,
+          "longitude": 139.686389,
+          "distance_meters": 11901.85416738,
+          "pm25_sensor_id": 6517288,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1214931,
+          "name": "\u5927\u7530\u533a\u5357\u5343\u675f\uff11\uff0d\uff13\uff13\uff0d\uff11",
+          "latitude": 35.597222,
+          "longitude": 139.697222,
+          "distance_meters": 9739.03428422,
+          "pm25_sensor_id": 6517351,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215051,
+          "name": "\u5bcc\u58eb\u898b\u5e02\u4e0b\u5357\u75512486-4",
+          "latitude": 35.846944,
+          "longitude": 139.575833,
+          "distance_meters": 20106.17463595,
+          "pm25_sensor_id": 6587318,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215069,
+          "name": "\u5c0f\u5e73\u5e02\u5c0f\u5ddd\u753a\uff12\uff0d\uff11\uff13\uff12\uff15",
+          "latitude": 35.725,
+          "longitude": 139.480556,
+          "distance_meters": 16288.64375142,
+          "pm25_sensor_id": 6519180,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215142,
+          "name": "\u5ddd\u53e3\u5e02\u5ddd\u53e3\u5e02\u6771\u9818\u5bb62-27-1",
+          "latitude": 35.796667,
+          "longitude": 139.751111,
+          "distance_meters": 16181.03836728,
+          "pm25_sensor_id": 6515789,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215145,
+          "name": "\u5ddd\u53e3\u5e02\u829d\u6a0b\u30ce\u722a\uff12\uff0d\uff19",
+          "latitude": 35.833056,
+          "longitude": 139.686389,
+          "distance_meters": 17707.29360841,
+          "pm25_sensor_id": 6516766,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215146,
+          "name": "\u5ddd\u5d0e\u5e02\u4e2d\u539f\u533a\u5c0f\u6749\u753a\uff13\uff0d\uff12\uff14\uff15",
+          "latitude": 35.572778,
+          "longitude": 139.659167,
+          "distance_meters": 11502.96340447,
+          "pm25_sensor_id": 6515247,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215147,
+          "name": "\u5ddd\u5d0e\u5e02\u4e2d\u539f\u533a\u6728\u6708\u4f4f\u5409\u753a\uff13\uff13\uff0d\uff11",
+          "latitude": 35.563611,
+          "longitude": 139.660833,
+          "distance_meters": 12528.36400172,
+          "pm25_sensor_id": 6518135,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215148,
+          "name": "\u5ddd\u5d0e\u5e02\u591a\u6469\u533a\u5bbf\u6cb3\u539f\uff12\uff0d\uff15\uff19\uff0d\uff12",
+          "latitude": 35.609444,
+          "longitude": 139.573333,
+          "distance_meters": 10171.11653483,
+          "pm25_sensor_id": 6519060,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215149,
+          "name": "\u5ddd\u5d0e\u5e02\u591a\u6469\u533a\u767b\u6238\uff11\uff13\uff12\uff19",
+          "latitude": 35.618611,
+          "longitude": 139.5625,
+          "distance_meters": 10200.64889033,
+          "pm25_sensor_id": 6519352,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215150,
+          "name": "\u5ddd\u5d0e\u5e02\u5bae\u524d\u533a\u571f\u6a4b\uff12\uff0d\uff11\uff0d\uff11",
+          "latitude": 35.581667,
+          "longitude": 139.583333,
+          "distance_meters": 12116.50504451,
+          "pm25_sensor_id": 6517017,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215151,
+          "name": "\u5ddd\u5d0e\u5e02\u5bae\u524d\u533a\u5bae\u524d\u5e73\uff13\uff0d\uff11\uff14\uff0d\uff11",
+          "latitude": 35.589444,
+          "longitude": 139.586111,
+          "distance_meters": 11245.47252901,
+          "pm25_sensor_id": 6515697,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215154,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u65e5\u9032\u753a\uff12\uff13\uff0d\uff11",
+          "latitude": 35.523333,
+          "longitude": 139.695278,
+          "distance_meters": 17443.6790969,
+          "pm25_sensor_id": 6521224,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215155,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u6771\u9580\u524d\uff12\uff0d\uff11\uff0d\uff11",
+          "latitude": 35.532778,
+          "longitude": 139.734167,
+          "distance_meters": 17634.35863144,
+          "pm25_sensor_id": 6518627,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215156,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u6c60\u4e0a\u753a\uff13",
+          "latitude": 35.518056,
+          "longitude": 139.732778,
+          "distance_meters": 19071.87419319,
+          "pm25_sensor_id": 6518423,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215157,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u7530\u5cf6\u753a\uff12\uff10\uff0d\uff15",
+          "latitude": 35.515,
+          "longitude": 139.712222,
+          "distance_meters": 18745.01728815,
+          "pm25_sensor_id": 6516803,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215158,
+          "name": "\u5ddd\u5d0e\u5e02\u5e78\u533a\u6238\u624b\u672c\u753a\uff11\uff0d\uff11\uff11\uff0d\uff13",
+          "latitude": 35.544167,
+          "longitude": 139.685833,
+          "distance_meters": 14998.89862799,
+          "pm25_sensor_id": 6519555,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215160,
+          "name": "\u5ddd\u5d0e\u5e02\u9ad8\u6d25\u533a\u6e9d\u53e3\uff11\uff0d\uff16\uff0d\uff11\uff10",
+          "latitude": 35.595556,
+          "longitude": 139.617222,
+          "distance_meters": 9435.9249472,
+          "pm25_sensor_id": 6628018,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215161,
+          "name": "\u5ddd\u5d0e\u5e02\u9ad8\u6d25\u533a\u6e9d\u53e3\uff15\uff0d\uff11\uff15\uff0d\uff17",
+          "latitude": 35.605,
+          "longitude": 139.6175,
+          "distance_meters": 8439.91633152,
+          "pm25_sensor_id": 6630288,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215162,
+          "name": "\u5ddd\u5d0e\u5e02\u9ebb\u751f\u533a\u7247\u5e73\uff12\uff0d\uff13\uff10\uff0d\uff17",
+          "latitude": 35.588056,
+          "longitude": 139.500556,
+          "distance_meters": 16721.93435841,
+          "pm25_sensor_id": 6515177,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215163,
+          "name": "\u5ddd\u5d0e\u5e02\u9ebb\u751f\u533a\u767e\u5408\u4e18\uff12\uff0d\uff11\uff10",
+          "latitude": 35.598889,
+          "longitude": 139.518889,
+          "distance_meters": 14671.33891013,
+          "pm25_sensor_id": 6516800,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215200,
+          "name": "\u5e02\u5ddd\u5e02\u672b\u5e83\uff11\uff0d\uff11\uff0d\uff14\uff18",
+          "latitude": 35.683056,
+          "longitude": 139.919722,
+          "distance_meters": 24401.80500294,
+          "pm25_sensor_id": 6516820,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215202,
+          "name": " \u5e02\u5ddd\u5e02\u7a32\u8377\u6728\uff12\u4e01\u76ee\uff14\u756a  \u7a32\u8377\u6728\uff12\u4e01\u76ee\u516c\u5712\u5185 ",
+          "latitude": 35.709444,
+          "longitude": 139.922778,
+          "distance_meters": 24936.83664268,
+          "pm25_sensor_id": 6519617,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215212,
+          "name": "\u3055\u3044\u305f\u307e\u5e02\u6d66\u548c\u533a\u5e38\u76e4\uff16\uff0d\uff14\uff0d\uff14",
+          "latitude": 35.859167,
+          "longitude": 139.649167,
+          "distance_meters": 20301.30716909,
+          "pm25_sensor_id": 6517115,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215248,
+          "name": "\u5e9c\u4e2d\u5e02\u56db\u8c37\uff14\uff0d\uff11\uff16\uff0d\uff14",
+          "latitude": 35.665556,
+          "longitude": 139.442222,
+          "distance_meters": 18875.70119619,
+          "pm25_sensor_id": 6517744,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215275,
+          "name": "\u6238\u7530\u5e02\u65b0\u66fd1093",
+          "latitude": 35.815556,
+          "longitude": 139.676389,
+          "distance_meters": 15641.18467839,
+          "pm25_sensor_id": 6520261,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215276,
+          "name": "\u6238\u7530\u5e02\u7f8e\u5973\u6728\uff15\uff0d\uff12\uff0d\uff11\uff16",
+          "latitude": 35.817778,
+          "longitude": 139.646111,
+          "distance_meters": 15713.25927995,
+          "pm25_sensor_id": 6515886,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215279,
+          "name": "\u6240\u6ca2\u5e02\u5c0f\u624b\u6307\u53571-25-15",
+          "latitude": 35.782222,
+          "longitude": 139.443056,
+          "distance_meters": 22134.29135743,
+          "pm25_sensor_id": 6519718,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215280,
+          "name": "\u6240\u6ca2\u5e02\u6771\u6240\u6ca2\uff13\uff0d\uff12\uff12\uff0d\uff18",
+          "latitude": 35.800556,
+          "longitude": 139.5225,
+          "distance_meters": 18000.91662543,
+          "pm25_sensor_id": 6516297,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215290,
+          "name": "\u6587\u4eac\u533a\u5927\u585a\uff13\uff0d\uff15\uff0d\uff11",
+          "latitude": 35.719444,
+          "longitude": 139.734722,
+          "distance_meters": 9022.31855745,
+          "pm25_sensor_id": 6517425,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215291,
+          "name": "\u6587\u4eac\u533a\u672c\u99d2\u8fbc\u56db\u4e01\u76ee35\u756a15\u53f7",
+          "latitude": 35.730556,
+          "longitude": 139.758333,
+          "distance_meters": 11487.49418196,
+          "pm25_sensor_id": 6517892,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215294,
+          "name": "\u65b0\u5bbf\u533a\u4e0b\u843d\u5408\u4e8c\u4e01\u76ee\uff12\u756a\u5730\u5148",
+          "latitude": 35.713889,
+          "longitude": 139.705556,
+          "distance_meters": 6519.10578533,
+          "pm25_sensor_id": 6516190,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215295,
+          "name": "\u65b0\u5bbf\u533a\u5185\u85e4\u753a\uff11\uff11",
+          "latitude": 35.677778,
+          "longitude": 139.716667,
+          "distance_meters": 6010.75054968,
+          "pm25_sensor_id": 6519799,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215329,
+          "name": "\u65e5\u91ce\u5e02\u843d\u5ddd\uff19\uff14\uff16\u756a\u5730\u5148",
+          "latitude": 35.652778,
+          "longitude": 139.436111,
+          "distance_meters": 19566.8761289,
+          "pm25_sensor_id": 6516601,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215373,
+          "name": "\u6749\u4e26\u533a\u4e45\u6211\u5c71\uff15\uff0d\uff13\uff16\uff0d\uff11\uff17",
+          "latitude": 35.686111,
+          "longitude": 139.605556,
+          "distance_meters": 4197.0794931,
+          "pm25_sensor_id": 6520049,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215375,
+          "name": "\u6771\u4e45\u7559\u7c73\u5e02\u4e2d\u592e\u753a\uff16\uff0d\uff19\uff0d\uff11",
+          "latitude": 35.75,
+          "longitude": 139.519444,
+          "distance_meters": 14396.52410161,
+          "pm25_sensor_id": 6515082,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215383,
+          "name": "\u6771\u6751\u5c71\u5e02\u672c\u753a\uff11\uff0d\uff11\uff10\u5148",
+          "latitude": 35.75,
+          "longitude": 139.469444,
+          "distance_meters": 18299.70252492,
+          "pm25_sensor_id": 6519686,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215412,
+          "name": "\u677f\u6a4b\u533a\u5927\u548c\u753a\uff11\uff14\uff0d\uff11\uff12",
+          "latitude": 35.758333,
+          "longitude": 139.708333,
+          "distance_meters": 10517.60434892,
+          "pm25_sensor_id": 6515900,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215413,
+          "name": "\u677f\u6a4b\u533a\u6c37\u5ddd\u753a\uff11\uff13\uff0d\uff11",
+          "latitude": 35.753611,
+          "longitude": 139.7075,
+          "distance_meters": 10028.01674586,
+          "pm25_sensor_id": 6519898,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215446,
+          "name": "\u6a2a\u6d5c\u5e02\u65ed\u533a\u9db4\u30f6\u5cf0\u753a\uff11\uff0d\uff14\uff12",
+          "latitude": 35.472222,
+          "longitude": 139.551389,
+          "distance_meters": 24342.87342646,
+          "pm25_sensor_id": 6518563,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215449,
+          "name": "\u6a2a\u6d5c\u5e02\u6e2f\u5317\u533a\u5927\u8c46\u6238\u753a\uff12\uff16\uff0d\uff11",
+          "latitude": 35.519167,
+          "longitude": 139.633333,
+          "distance_meters": 17490.76668259,
+          "pm25_sensor_id": 6515639,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215455,
+          "name": "\u6a2a\u6d5c\u5e02\u795e\u5948\u5ddd\u533a\u5e83\u53f0\u592a\u7530\u753a\uff13\uff0d\uff18",
+          "latitude": 35.477222,
+          "longitude": 139.629167,
+          "distance_meters": 22159.79109645,
+          "pm25_sensor_id": 6519956,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215456,
+          "name": "\u6a2a\u6d5c\u5e02\u7dd1\u533a\u4e09\u4fdd\u753a\uff11\uff18\uff16\uff17",
+          "latitude": 35.516111,
+          "longitude": 139.526944,
+          "distance_meters": 20987.02314969,
+          "pm25_sensor_id": 6518433,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215457,
+          "name": "\u6a2a\u6d5c\u5e02\u897f\u533a\u5e73\u6cbc\uff12\uff0d\uff11\uff11\uff0d\uff13\uff16",
+          "latitude": 35.457778,
+          "longitude": 139.615278,
+          "distance_meters": 24441.22156922,
+          "pm25_sensor_id": 6515844,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215458,
+          "name": "\u6a2a\u6d5c\u5e02\u897f\u533a\u6d45\u9593\u753a\uff11\uff0d\uff11\uff16",
+          "latitude": 35.465556,
+          "longitude": 139.611667,
+          "distance_meters": 23632.10366142,
+          "pm25_sensor_id": 6521194,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215460,
+          "name": "\u6a2a\u6d5c\u5e02\u90fd\u7b51\u533a\u8305\u30f6\u5d0e\u4e2d\u592e\uff13\uff12\uff0d\uff11",
+          "latitude": 35.544722,
+          "longitude": 139.570278,
+          "distance_meters": 16290.17297227,
+          "pm25_sensor_id": 6515020,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215462,
+          "name": "\u6a2a\u6d5c\u5e02\u9752\u8449\u533a\u3057\u3089\u3068\u308a\u53f0\uff15",
+          "latitude": 35.54,
+          "longitude": 139.514722,
+          "distance_meters": 19474.79836229,
+          "pm25_sensor_id": 6516171,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215463,
+          "name": "\u6a2a\u6d5c\u5e02\u9752\u8449\u533a\u5e02\u30f6\u5c3e\u753a\uff13\uff11\uff0d\uff14",
+          "latitude": 35.5525,
+          "longitude": 139.537222,
+          "distance_meters": 17126.80010638,
+          "pm25_sensor_id": 6519578,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215465,
+          "name": "\u6a2a\u6d5c\u5e02\u9db4\u898b\u533a\u672c\u753a\u901a\uff14\uff0d\uff11\uff17\uff11\uff0d\uff12\uff13",
+          "latitude": 35.500278,
+          "longitude": 139.684722,
+          "distance_meters": 19766.5238132,
+          "pm25_sensor_id": 6519654,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215474,
+          "name": "\u6b66\u8535\u91ce\u5e02\u95a2\u524d\uff15\uff0d\uff12\uff11",
+          "latitude": 35.708333,
+          "longitude": 139.541667,
+          "distance_meters": 10459.08003624,
+          "pm25_sensor_id": 6518512,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215475,
+          "name": "\u6b66\u8535\u91ce\u5e02\u95a2\u524d\uff13\uff0d\uff12\uff0d\uff12\uff10",
+          "latitude": 35.711111,
+          "longitude": 139.558333,
+          "distance_meters": 9181.14847035,
+          "pm25_sensor_id": 6515282,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215487,
+          "name": "\u6c5f\u6238\u5ddd\u533a\u6625\u6c5f\u753a\uff15\uff0d\uff13\u30fc\uff13",
+          "latitude": 35.677778,
+          "longitude": 139.880556,
+          "distance_meters": 20845.79110008,
+          "pm25_sensor_id": 6518371,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215488,
+          "name": "\u6c5f\u6238\u5ddd\u533a\u9e7f\u9aa8\uff11\uff0d\uff11\uff15\uff0d\uff11",
+          "latitude": 35.705556,
+          "longitude": 139.888889,
+          "distance_meters": 21839.94364985,
+          "pm25_sensor_id": 6520700,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215489,
+          "name": "\u6c5f\u6771\u533a\u4e80\u6238\uff17\uff0d\uff14\uff12",
+          "latitude": 35.694444,
+          "longitude": 139.838889,
+          "distance_meters": 17190.76550695,
+          "pm25_sensor_id": 6520296,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215490,
+          "name": "\u6c5f\u6771\u533a\u5927\u5cf6\uff13\uff0d\uff11\uff0d\uff13",
+          "latitude": 35.686111,
+          "longitude": 139.830556,
+          "distance_meters": 16354.72439696,
+          "pm25_sensor_id": 6517153,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215491,
+          "name": "\u6c5f\u6771\u533a\u8fb0\u5df3\u4e00\u4e01\u76ee\uff19\u756a\u5730\u5148",
+          "latitude": 35.647222,
+          "longitude": 139.813889,
+          "distance_meters": 15157.4480454,
+          "pm25_sensor_id": 6519358,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215526,
+          "name": "\u6d66\u5b89\u5e02\u732b\u5b9f\uff11\uff0d\uff12\uff0d\uff17",
+          "latitude": 35.655556,
+          "longitude": 139.909167,
+          "distance_meters": 23550.10692491,
+          "pm25_sensor_id": 6516719,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215527,
+          "name": "\u6d66\u5b89\u5e02\u7f8e\u6d5c\uff14\uff0d\uff16",
+          "latitude": 35.652222,
+          "longitude": 139.914167,
+          "distance_meters": 24039.32981829,
+          "pm25_sensor_id": 9048031,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215536,
+          "name": "\u6e05\u702c\u5e02\u4e0a\u6e05\u6238\uff12\uff0d\uff16\uff0d\uff14\uff11",
+          "latitude": 35.777778,
+          "longitude": 139.525,
+          "distance_meters": 15985.48680135,
+          "pm25_sensor_id": 6521115,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215541,
+          "name": "\u6e0b\u8c37\u533a\u7b39\u585a\uff11\uff0d\uff16\uff14\uff0d\uff11\uff19",
+          "latitude": 35.669444,
+          "longitude": 139.663889,
+          "distance_meters": 1440.65070732,
+          "pm25_sensor_id": 6519292,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215542,
+          "name": "\u6e2f\u533a\u53f0\u5834\uff11\uff0d\uff13\uff0d\uff11",
+          "latitude": 35.630556,
+          "longitude": 139.780556,
+          "distance_meters": 12836.74611887,
+          "pm25_sensor_id": 6517966,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215543,
+          "name": "\u6e2f\u533a\u9ad8\u8f2a\uff12\uff0d\uff12\uff10",
+          "latitude": 35.633333,
+          "longitude": 139.741667,
+          "distance_meters": 9543.38881794,
+          "pm25_sensor_id": 6519036,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215544,
+          "name": "\u6e2f\u533a\u9ad8\u8f2a\u4e00\u4e01\u76ee6\u756a",
+          "latitude": 35.642222,
+          "longitude": 139.735833,
+          "distance_meters": 8613.81216145,
+          "pm25_sensor_id": 6520798,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215565,
+          "name": "\u72db\u6c5f\u5e02\u4e2d\u548c\u6cc9\uff13\uff0d\uff14\uff0d\uff11\uff10",
+          "latitude": 35.630556,
+          "longitude": 139.575,
+          "distance_meters": 8493.81428955,
+          "pm25_sensor_id": 6519424,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215592,
+          "name": "\u753a\u7530\u5e02\u80fd\u30b1\u8c37\u753a\uff11\uff15\uff11\uff12",
+          "latitude": 35.588889,
+          "longitude": 139.486111,
+          "distance_meters": 17749.04392377,
+          "pm25_sensor_id": 6515005,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215593,
+          "name": "\u753a\u7530\u5e02\u91d1\u68ee1-22",
+          "latitude": 35.548889,
+          "longitude": 139.451944,
+          "distance_meters": 22858.34424818,
+          "pm25_sensor_id": 6519103,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215604,
+          "name": "\u76ee\u9ed2\u533a\u67ff\u306e\u6728\u5742\uff11\uff0d\uff11\uff0d\uff14",
+          "latitude": 35.620278,
+          "longitude": 139.681667,
+          "distance_meters": 6824.04042948,
+          "pm25_sensor_id": 6521162,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215605,
+          "name": "\u76ee\u9ed2\u533a\u7891\u6587\u8c37\uff14\uff0d\uff11\uff19\uff0d\uff12\uff15",
+          "latitude": 35.616667,
+          "longitude": 139.686111,
+          "distance_meters": 7358.58570206,
+          "pm25_sensor_id": 6517384,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215606,
+          "name": "\u76ee\u9ed2\u533a\u9752\u8449\u53f0\uff13\uff0d\uff16",
+          "latitude": 35.65,
+          "longitude": 139.691667,
+          "distance_meters": 4741.30297737,
+          "pm25_sensor_id": 6517933,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215716,
+          "name": "\u7acb\u5ddd\u5e02\u6cc9\u753a\uff11\uff11\uff15\uff16\uff0d\uff19",
+          "latitude": 35.691667,
+          "longitude": 139.422222,
+          "distance_meters": 20717.29186173,
+          "pm25_sensor_id": 6519502,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215737,
+          "name": "\u7df4\u99ac\u533a\u5317\u753a\uff11\uff0d\uff11\uff14\uff0d\uff11\uff11",
+          "latitude": 35.761111,
+          "longitude": 139.666667,
+          "distance_meters": 9536.88236128,
+          "pm25_sensor_id": 6516891,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215738,
+          "name": "\u7df4\u99ac\u533a\u77f3\u795e\u4e95\u753a\uff15\uff0d\uff12\uff14\u5730\u5148",
+          "latitude": 35.733333,
+          "longitude": 139.602778,
+          "distance_meters": 7660.29196005,
+          "pm25_sensor_id": 6517374,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215739,
+          "name": "\u7df4\u99ac\u533a\u7df4\u99ac\uff12\uff0d\uff12\uff17\uff0d\uff12\uff18",
+          "latitude": 35.743333,
+          "longitude": 139.653611,
+          "distance_meters": 7454.67373007,
+          "pm25_sensor_id": 6519376,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215779,
+          "name": "\u8349\u52a0\u5e02\u82b1\u68174-15-12",
+          "latitude": 35.835556,
+          "longitude": 139.793056,
+          "distance_meters": 21893.36940237,
+          "pm25_sensor_id": 6519122,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215784,
+          "name": "\u8352\u5ddd\u533a\u5357\u5343\u4f4f\uff11\uff0d\uff14\uff0d\uff11\uff11",
+          "latitude": 35.730556,
+          "longitude": 139.791667,
+          "distance_meters": 14143.98506579,
+          "pm25_sensor_id": 6515232,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215787,
+          "name": "\u845b\u98fe\u533a\u4e80\u6709\u4e8c\u4e01\u76ee\uff17\uff15\u756a\uff11\u53f7",
+          "latitude": 35.761111,
+          "longitude": 139.855556,
+          "distance_meters": 20825.06598616,
+          "pm25_sensor_id": 6519113,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215788,
+          "name": "\u845b\u98fe\u533a\u6c34\u5143\u516c\u5712\uff13\uff0d\uff12",
+          "latitude": 35.786111,
+          "longitude": 139.868889,
+          "distance_meters": 23233.34448949,
+          "pm25_sensor_id": 6518334,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215789,
+          "name": "\u845b\u98fe\u533a\u938c\u5009\uff12\u4e01\u76ee\uff12\uff11\u756a\uff14\u53f7",
+          "latitude": 35.741667,
+          "longitude": 139.880556,
+          "distance_meters": 22066.55009952,
+          "pm25_sensor_id": 6521016,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215832,
+          "name": "\u897f\u6771\u4eac\u5e02\u4e0b\u4fdd\u8c37\u4e00\u4e01\u76ee\uff14\u756a",
+          "latitude": 35.75,
+          "longitude": 139.558333,
+          "distance_meters": 11674.9944559,
+          "pm25_sensor_id": 6518993,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215833,
+          "name": "\u897f\u6771\u4eac\u5e02\u5357\u753a\uff15\uff0d\uff16\uff0d\uff11\uff13",
+          "latitude": 35.722222,
+          "longitude": 139.541667,
+          "distance_meters": 11078.75345262,
+          "pm25_sensor_id": 6517649,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215834,
+          "name": "\u897f\u6771\u4eac\u5e02\u67f3\u6ca2\uff12\uff0d\uff11\uff18\u5148",
+          "latitude": 35.722222,
+          "longitude": 139.555556,
+          "distance_meters": 9980.04462633,
+          "pm25_sensor_id": 6520201,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215839,
+          "name": "\u8abf\u5e03\u5e02\u6df1\u5927\u5bfa\u5357\u753a\uff14\uff0d\uff11\uff16\uff0d\uff12\uff13",
+          "latitude": 35.663889,
+          "longitude": 139.558333,
+          "distance_meters": 8437.78331238,
+          "pm25_sensor_id": 6519052,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215848,
+          "name": "\u8c4a\u5cf6\u533a\u897f\u5de3\u9d28\uff12\uff0d\uff13\uff19\uff0d\uff15",
+          "latitude": 35.738611,
+          "longitude": 139.729444,
+          "distance_meters": 9962.36076712,
+          "pm25_sensor_id": 6517962,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215878,
+          "name": "\u8db3\u7acb\u533a\u4e2d\u592e\u672c\u753a\uff11\uff0d\uff11\uff17",
+          "latitude": 35.772222,
+          "longitude": 139.805556,
+          "distance_meters": 17630.28490315,
+          "pm25_sensor_id": 6516320,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215879,
+          "name": "\u8db3\u7acb\u533a\u7dbe\u702c\uff16\uff0d\uff12\uff13",
+          "latitude": 35.766944,
+          "longitude": 139.829167,
+          "distance_meters": 19060.1149386,
+          "pm25_sensor_id": 6520100,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1215880,
+          "name": "\u8db3\u7acb\u533a\u897f\u65b0\u4e95\uff16\uff0d\uff12\uff11\uff0d\uff13",
+          "latitude": 35.777778,
+          "longitude": 139.780556,
+          "distance_meters": 16306.53031931,
+          "pm25_sensor_id": 6517339,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1298213,
+          "name": "\u65b0\u5bbf\u533a\u5185\u85e4\u753a\uff11\uff11",
+          "latitude": 35.681389,
+          "longitude": 139.718611,
+          "distance_meters": 6210.79359987,
+          "pm25_sensor_id": 6587218,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 1303158,
+          "name": "Meguro, Japan",
+          "latitude": 35.628184,
+          "longitude": 139.704029,
+          "distance_meters": 7214.99641265,
+          "pm25_sensor_id": 6591465,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 2071235,
+          "name": "\u5927\u7530\u533a\u6771\u7cc0\u8c37\uff11\uff0d\uff12\uff11\uff0d\uff11\uff15",
+          "latitude": 35.555556,
+          "longitude": 139.741667,
+          "distance_meters": 15738.40896757,
+          "pm25_sensor_id": 8605965,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 2894935,
+          "name": "\u5c0f\u91d1\u4e95\u5e02\u6771\u753a\u4e00\u4e01\u76ee7\u756a19\u53f7",
+          "latitude": 35.687222,
+          "longitude": 139.5225,
+          "distance_meters": 11633.49929693,
+          "pm25_sensor_id": 9581005,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 2978379,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u6771\u7530\u753a5-4",
+          "latitude": 35.529722,
+          "longitude": 139.7025,
+          "distance_meters": 16926.30615197,
+          "pm25_sensor_id": 10061111,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 3325089,
+          "name": "\u65b0\u5ea7\u5e02\u672c\u591a\uff11\uff0d\uff14",
+          "latitude": 35.778889,
+          "longitude": 139.556111,
+          "distance_meters": 14227.93723137,
+          "pm25_sensor_id": 11709022,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 5328305,
+          "name": "\u5ddd\u5d0e\u5e02\u5ddd\u5d0e\u533a\u7802\u5b501-9-3",
+          "latitude": 35.530833,
+          "longitude": 139.701944,
+          "distance_meters": 16793.86905248,
+          "pm25_sensor_id": 13786674,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 6143563,
+          "name": "\u6e0b\u8c37\u533a\u672c\u753a6-6-2",
+          "latitude": 35.681944,
+          "longitude": 139.679167,
+          "distance_meters": 2689.85052838,
+          "pm25_sensor_id": 14730719,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": "East Asia",
+      "coordinates": {
+        "latitude": 37.5665,
+        "longitude": 126.978
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 87,
+      "stations": [
+        {
+          "location_id": 2622586,
+          "name": "\ud64d\ub989\ub85c",
+          "latitude": 37.580167,
+          "longitude": 127.044856,
+          "distance_meters": 6097.67002254,
+          "pm25_sensor_id": 8533919,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622594,
+          "name": "\uc2e0\uc7a5\ub3d9",
+          "latitude": 37.539109,
+          "longitude": 127.214608,
+          "distance_meters": 21127.28631048,
+          "pm25_sensor_id": 8534922,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622606,
+          "name": "\uae08\uace1\ub3d9",
+          "latitude": 37.6356,
+          "longitude": 127.2162,
+          "distance_meters": 22389.04910411,
+          "pm25_sensor_id": 8537554,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622608,
+          "name": "\ub3c4\uc0b0\ub300\ub85c",
+          "latitude": 37.516083,
+          "longitude": 127.019694,
+          "distance_meters": 6699.93646168,
+          "pm25_sensor_id": 8537255,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622609,
+          "name": "\uc8fc\uc5fd\ub3d9",
+          "latitude": 37.6683,
+          "longitude": 126.7564,
+          "distance_meters": 22592.57441672,
+          "pm25_sensor_id": 8535210,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622627,
+          "name": "\ub0b4\ub3d9",
+          "latitude": 37.5203,
+          "longitude": 126.7737,
+          "distance_meters": 18768.86717995,
+          "pm25_sensor_id": 8535813,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622636,
+          "name": "\uace0\ucc9c\ub3d9",
+          "latitude": 37.3442,
+          "longitude": 126.969,
+          "distance_meters": 24685.07848588,
+          "pm25_sensor_id": 8542072,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622675,
+          "name": "\ucc9c\ud638\ub300\ub85c",
+          "latitude": 37.534035,
+          "longitude": 127.139172,
+          "distance_meters": 14690.87812343,
+          "pm25_sensor_id": 8534162,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622687,
+          "name": "\uc784\ud559",
+          "latitude": 37.543224,
+          "longitude": 126.737849,
+          "distance_meters": 21376.57990288,
+          "pm25_sensor_id": 8535547,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622689,
+          "name": "\ub178\uc6d0\uad6c",
+          "latitude": 37.657415,
+          "longitude": 127.067876,
+          "distance_meters": 12837.09486007,
+          "pm25_sensor_id": 8535152,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622714,
+          "name": "\uc9112\ub3d9",
+          "latitude": 37.4939,
+          "longitude": 126.7701,
+          "distance_meters": 20065.20848079,
+          "pm25_sensor_id": 8534497,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622718,
+          "name": "\uc6d0\ub2f9",
+          "latitude": 37.5941,
+          "longitude": 126.6986,
+          "distance_meters": 24868.96227785,
+          "pm25_sensor_id": 8536519,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622724,
+          "name": "\uc131\ub0a8\ub300\ub85c(\ubaa8\ub780\uc5ed)",
+          "latitude": 37.4339,
+          "longitude": 127.1293,
+          "distance_meters": 19889.11430368,
+          "pm25_sensor_id": 8534286,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622727,
+          "name": "\uc601\ub4f1\ud3ec\uad6c",
+          "latitude": 37.526339,
+          "longitude": 126.896256,
+          "distance_meters": 8488.29582475,
+          "pm25_sensor_id": 8534048,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622780,
+          "name": "\uacc4\uc0b0",
+          "latitude": 37.546111,
+          "longitude": 126.730278,
+          "distance_meters": 22005.12844386,
+          "pm25_sensor_id": 8536223,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622782,
+          "name": "\ub3d9\ub300\ubb38\uad6c",
+          "latitude": 37.576169,
+          "longitude": 127.029642,
+          "distance_meters": 4686.63782855,
+          "pm25_sensor_id": 8537190,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622791,
+          "name": "\uc758\uc815\ubd80\ub3d9",
+          "latitude": 37.735582,
+          "longitude": 127.040421,
+          "distance_meters": 19558.13395983,
+          "pm25_sensor_id": 8534952,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622793,
+          "name": "\uc6b4\uc911\ub3d9",
+          "latitude": 37.390588,
+          "longitude": 127.077838,
+          "distance_meters": 21428.10750754,
+          "pm25_sensor_id": 8534995,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622796,
+          "name": "\uac15\ubd81\uad6c",
+          "latitude": 37.64793,
+          "longitude": 127.011952,
+          "distance_meters": 9522.08325992,
+          "pm25_sensor_id": 8537436,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622807,
+          "name": "\ubcf5\uc815\ub3d9",
+          "latitude": 37.4563598,
+          "longitude": 127.1304652,
+          "distance_meters": 18197.07249719,
+          "pm25_sensor_id": 8536158,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622825,
+          "name": "\ud589\uc2e0\ub3d9",
+          "latitude": 37.6251,
+          "longitude": 126.8423,
+          "distance_meters": 13635.14484396,
+          "pm25_sensor_id": 8534588,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622827,
+          "name": "\ubcc4\ub0b4\ub3d9",
+          "latitude": 37.652924,
+          "longitude": 127.11586,
+          "distance_meters": 15497.67148566,
+          "pm25_sensor_id": 8534271,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622837,
+          "name": "\uc911\uad6c",
+          "latitude": 37.564639,
+          "longitude": 126.975961,
+          "distance_meters": 274.06859559,
+          "pm25_sensor_id": 8534251,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622851,
+          "name": "\uc2dd\uc0ac\ub3d9",
+          "latitude": 37.685514,
+          "longitude": 126.813441,
+          "distance_meters": 19634.42487635,
+          "pm25_sensor_id": 8541173,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622858,
+          "name": "\uace0\ucd0c\uc74d",
+          "latitude": 37.606724,
+          "longitude": 126.762831,
+          "distance_meters": 19521.74634038,
+          "pm25_sensor_id": 8535787,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622907,
+          "name": "\ub3d9\uc791\uad6c",
+          "latitude": 37.480989,
+          "longitude": 126.971547,
+          "distance_meters": 9507.77788882,
+          "pm25_sensor_id": 8536653,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622916,
+          "name": "\uc885\ub85c",
+          "latitude": 37.570633,
+          "longitude": 126.996783,
+          "distance_meters": 1721.61126186,
+          "pm25_sensor_id": 8535784,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622918,
+          "name": "\uacfc\ucc9c\ub3d9",
+          "latitude": 37.448806,
+          "longitude": 127.002329,
+          "distance_meters": 13238.45612162,
+          "pm25_sensor_id": 8534874,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622932,
+          "name": "\uc624\uc815\ub3d9",
+          "latitude": 37.5278,
+          "longitude": 126.7967,
+          "distance_meters": 16587.21459851,
+          "pm25_sensor_id": 8536574,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622950,
+          "name": "\uccad\uacc4\ucc9c\ub85c",
+          "latitude": 37.56865,
+          "longitude": 126.998083,
+          "distance_meters": 1790.22146108,
+          "pm25_sensor_id": 8536651,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622985,
+          "name": "\ub2f9\ub3d9",
+          "latitude": 37.3536806,
+          "longitude": 126.9449892,
+          "distance_meters": 23799.90776233,
+          "pm25_sensor_id": 8534820,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2622995,
+          "name": "\ucca0\uc0b0\ub3d9",
+          "latitude": 37.476221,
+          "longitude": 126.86981,
+          "distance_meters": 13851.62685015,
+          "pm25_sensor_id": 8534982,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623004,
+          "name": "\uac15\ub0a8\ub300\ub85c",
+          "latitude": 37.482867,
+          "longitude": 127.035621,
+          "distance_meters": 10587.87704809,
+          "pm25_sensor_id": 8535427,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623048,
+          "name": "\uae08\ucc9c\uad6c",
+          "latitude": 37.452386,
+          "longitude": 126.908333,
+          "distance_meters": 14083.5827264,
+          "pm25_sensor_id": 8534777,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623052,
+          "name": "\uc740\ud3c9\uad6c",
+          "latitude": 37.6104714,
+          "longitude": 126.9335038,
+          "distance_meters": 6265.94780639,
+          "pm25_sensor_id": 8534887,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623069,
+          "name": "\ub3d9\uad6c\ub3d9",
+          "latitude": 37.6187,
+          "longitude": 127.1383,
+          "distance_meters": 15296.68855514,
+          "pm25_sensor_id": 8535877,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623078,
+          "name": "\uc2e0\uc6d0\ub3d9",
+          "latitude": 37.666362,
+          "longitude": 126.886708,
+          "distance_meters": 13704.36563345,
+          "pm25_sensor_id": 8535769,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623080,
+          "name": "\uc6a9\uc0b0\uad6c",
+          "latitude": 37.532057,
+          "longitude": 127.002371,
+          "distance_meters": 4387.65002884,
+          "pm25_sensor_id": 8534744,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623112,
+          "name": "\ub3c4\ubd09\uad6c",
+          "latitude": 37.654278,
+          "longitude": 127.029333,
+          "distance_meters": 10745.11639861,
+          "pm25_sensor_id": 8537218,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623115,
+          "name": "\ubd80\ub9bc\ub3d9",
+          "latitude": 37.394327,
+          "longitude": 126.956859,
+          "distance_meters": 19200.1779426,
+          "pm25_sensor_id": 8541587,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623116,
+          "name": "\uc1a1\ud30c\uad6c",
+          "latitude": 37.502685,
+          "longitude": 127.092385,
+          "distance_meters": 12343.98268338,
+          "pm25_sensor_id": 8535634,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623134,
+          "name": "\uc1a1\uc0b03\ub3d9",
+          "latitude": 37.7481,
+          "longitude": 127.106,
+          "distance_meters": 23104.65149915,
+          "pm25_sensor_id": 8534411,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623154,
+          "name": "\uac15\ubcc0\ubd81\ub85c",
+          "latitude": 37.539283,
+          "longitude": 127.040943,
+          "distance_meters": 6329.21791845,
+          "pm25_sensor_id": 8536181,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623170,
+          "name": "\uc0bc\uc0b0",
+          "latitude": 37.51279,
+          "longitude": 126.73643,
+          "distance_meters": 22166.23481954,
+          "pm25_sensor_id": 8537061,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623172,
+          "name": "\uc1a1\ub0b4\ub300\ub85c(\uc911\ub3d9)",
+          "latitude": 37.5056,
+          "longitude": 126.759,
+          "distance_meters": 20502.07612525,
+          "pm25_sensor_id": 8534533,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623194,
+          "name": "\ub3d9\uc791\ub300\ub85c \uc911\uc559\ucc28\ub85c",
+          "latitude": 37.489495,
+          "longitude": 126.982489,
+          "distance_meters": 8555.80340316,
+          "pm25_sensor_id": 8536412,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623198,
+          "name": "\uad6c\ub85c\uad6c",
+          "latitude": 37.498498,
+          "longitude": 126.889692,
+          "distance_meters": 10857.50810031,
+          "pm25_sensor_id": 8537450,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623214,
+          "name": "\ubc31\ub9c8\ub85c(\ub9c8\ub450\uc5ed)",
+          "latitude": 37.6545086,
+          "longitude": 126.7755571,
+          "distance_meters": 20369.53607761,
+          "pm25_sensor_id": 8535259,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623259,
+          "name": "\uc131\ub3d9\uad6c",
+          "latitude": 37.542036,
+          "longitude": 127.049685,
+          "distance_meters": 6891.61124713,
+          "pm25_sensor_id": 8537406,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623276,
+          "name": "\ubaa9\uac10\ub3d9",
+          "latitude": 37.3857,
+          "longitude": 126.8619,
+          "distance_meters": 22541.54084057,
+          "pm25_sensor_id": 8536863,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623321,
+          "name": "\uc885\ub85c\uad6c",
+          "latitude": 37.572025,
+          "longitude": 127.005028,
+          "distance_meters": 2465.2372065,
+          "pm25_sensor_id": 8535022,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623336,
+          "name": "\uc548\uc5918\ub3d9",
+          "latitude": 37.384904,
+          "longitude": 126.931247,
+          "distance_meters": 20574.619404,
+          "pm25_sensor_id": 8543609,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623343,
+          "name": "\uc911\ub791\uad6c",
+          "latitude": 37.584953,
+          "longitude": 127.094283,
+          "distance_meters": 10474.1687061,
+          "pm25_sensor_id": 8536940,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623345,
+          "name": "\ub300\uc57c\ub3d9",
+          "latitude": 37.4431,
+          "longitude": 126.7884,
+          "distance_meters": 21647.62483738,
+          "pm25_sensor_id": 8548054,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623346,
+          "name": "\uc601\ub4f1\ud3ec\ub85c",
+          "latitude": 37.520222,
+          "longitude": 126.904967,
+          "distance_meters": 8248.55935764,
+          "pm25_sensor_id": 8537162,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623367,
+          "name": "\uc548\uc5912\ub3d9",
+          "latitude": 37.4051,
+          "longitude": 126.9178,
+          "distance_meters": 18687.7583001,
+          "pm25_sensor_id": 8542830,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623394,
+          "name": "\ud55c\uac15\ub300\ub85c",
+          "latitude": 37.549389,
+          "longitude": 126.971519,
+          "distance_meters": 1983.57447852,
+          "pm25_sensor_id": 8545898,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623422,
+          "name": "\uc0c1\ub300\uc6d0\ub3d9",
+          "latitude": 37.433169,
+          "longitude": 127.164372,
+          "distance_meters": 22148.88759141,
+          "pm25_sensor_id": 8536375,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623424,
+          "name": "\uac15\ub3d9\uad6c",
+          "latitude": 37.545089,
+          "longitude": 127.136806,
+          "distance_meters": 14231.83378308,
+          "pm25_sensor_id": 8534675,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623430,
+          "name": "\ud654\ub791\ub85c",
+          "latitude": 37.617315,
+          "longitude": 127.07512,
+          "distance_meters": 10265.43652975,
+          "pm25_sensor_id": 8536038,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623440,
+          "name": "\uc11c\ub300\ubb38\uad6c",
+          "latitude": 37.593749,
+          "longitude": 126.949534,
+          "distance_meters": 3933.05149551,
+          "pm25_sensor_id": 8537411,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623442,
+          "name": "\uacbd\ucd98\ub85c",
+          "latitude": 37.609158,
+          "longitude": 127.163109,
+          "distance_meters": 17020.89152617,
+          "pm25_sensor_id": 8534839,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623465,
+          "name": "\uac15\uc11c\uad6c",
+          "latitude": 37.544656,
+          "longitude": 126.835094,
+          "distance_meters": 12857.79252629,
+          "pm25_sensor_id": 8536367,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623498,
+          "name": "\ud638\uacc43\ub3d9",
+          "latitude": 37.367722,
+          "longitude": 126.958989,
+          "distance_meters": 22125.66789686,
+          "pm25_sensor_id": 8537216,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623508,
+          "name": "\uc0ac\uc6b0\ub3d9",
+          "latitude": 37.619335,
+          "longitude": 126.716748,
+          "distance_meters": 23806.19977746,
+          "pm25_sensor_id": 8533987,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623532,
+          "name": "\uc591\ucc9c\uad6c",
+          "latitude": 37.523286,
+          "longitude": 126.858689,
+          "distance_meters": 11583.42343009,
+          "pm25_sensor_id": 8537185,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623536,
+          "name": "\ubcc4\uc591\ub3d9",
+          "latitude": 37.423889,
+          "longitude": 126.994512,
+          "distance_meters": 15895.16925523,
+          "pm25_sensor_id": 8536287,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623538,
+          "name": "\ubbf8\uc0ac",
+          "latitude": 37.567014,
+          "longitude": 127.186023,
+          "distance_meters": 18378.22254437,
+          "pm25_sensor_id": 8536402,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623557,
+          "name": "\uad11\uc9c4\uad6c",
+          "latitude": 37.544639,
+          "longitude": 127.095706,
+          "distance_meters": 10679.75188172,
+          "pm25_sensor_id": 8535636,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623563,
+          "name": "\uc2e0\ucd0c\ub85c",
+          "latitude": 37.554936,
+          "longitude": 126.937619,
+          "distance_meters": 3791.6472405,
+          "pm25_sensor_id": 8537117,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623577,
+          "name": "\uc0b0\ubcf8\ub3d9",
+          "latitude": 37.3612,
+          "longitude": 126.9362,
+          "distance_meters": 23083.62763108,
+          "pm25_sensor_id": 8537417,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623582,
+          "name": "\ud6a8\uc131",
+          "latitude": 37.52922,
+          "longitude": 126.71511,
+          "distance_meters": 23596.90250185,
+          "pm25_sensor_id": 8537455,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623586,
+          "name": "\ub9c8\ud3ec\uad6c",
+          "latitude": 37.55561,
+          "longitude": 126.905457,
+          "distance_meters": 6522.38683442,
+          "pm25_sensor_id": 8536240,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623617,
+          "name": "\ub300\uc655\ud310\uad50\ub85c(\ubc31\ud604\ub3d9)",
+          "latitude": 37.3825762,
+          "longitude": 127.1027442,
+          "distance_meters": 23204.50381227,
+          "pm25_sensor_id": 8536945,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623643,
+          "name": "\uc18c\ud558\ub3d9",
+          "latitude": 37.452158,
+          "longitude": 126.884909,
+          "distance_meters": 15125.84910545,
+          "pm25_sensor_id": 8537018,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623647,
+          "name": "\uc640\ubd80\uc74d",
+          "latitude": 37.580842,
+          "longitude": 127.226766,
+          "distance_meters": 22033.18294195,
+          "pm25_sensor_id": 8535228,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623679,
+          "name": "\uacf5\ud56d\ub300\ub85c",
+          "latitude": 37.562821,
+          "longitude": 126.826071,
+          "distance_meters": 13429.00404229,
+          "pm25_sensor_id": 8535546,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623681,
+          "name": "\uc18c\uc0ac\ubcf8\ub3d9",
+          "latitude": 37.4800328,
+          "longitude": 126.7999056,
+          "distance_meters": 18437.62198907,
+          "pm25_sensor_id": 8533982,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623711,
+          "name": "\uc624\ub0a8\uc74d",
+          "latitude": 37.698672,
+          "longitude": 127.204729,
+          "distance_meters": 24813.79129141,
+          "pm25_sensor_id": 8535113,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623718,
+          "name": "\uc815\ub989\ub85c",
+          "latitude": 37.603593,
+          "longitude": 127.026007,
+          "distance_meters": 5910.02123897,
+          "pm25_sensor_id": 8536929,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2623811,
+          "name": "\uc2dc\ud765\ub300\ub85c",
+          "latitude": 37.474899,
+          "longitude": 126.898657,
+          "distance_meters": 12351.32103973,
+          "pm25_sensor_id": 8536614,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 3916039,
+          "name": "\uad00\uc545\uad6c",
+          "latitude": 37.477837,
+          "longitude": 126.959128,
+          "distance_meters": 9980.89114754,
+          "pm25_sensor_id": 12648461,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 4402010,
+          "name": "\uc11c\ucd08\uad6c",
+          "latitude": 37.501783,
+          "longitude": 126.996573,
+          "distance_meters": 7367.98780229,
+          "pm25_sensor_id": 13045897,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 4872069,
+          "name": "\ubd80\ud3c9",
+          "latitude": 37.499184,
+          "longitude": 126.723415,
+          "distance_meters": 23709.8252345,
+          "pm25_sensor_id": 13439917,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 4872070,
+          "name": "\ubd80\ud3c9\uc5ed",
+          "latitude": 37.490447,
+          "longitude": 126.723486,
+          "distance_meters": 24028.36554328,
+          "pm25_sensor_id": 13439913,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 4953358,
+          "name": "\uac15\ub0a8\uad6c",
+          "latitude": 37.515336,
+          "longitude": 127.049357,
+          "distance_meters": 8486.22756287,
+          "pm25_sensor_id": 13507900,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 6136410,
+          "name": "\uac10\uc77c",
+          "latitude": 37.506537,
+          "longitude": 127.163589,
+          "distance_meters": 17701.48634954,
+          "pm25_sensor_id": 14678318,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Bangkok",
+      "country": "Thailand",
+      "region": "Southeast Asia",
+      "coordinates": {
+        "latitude": 13.7563,
+        "longitude": 100.5018
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 74,
+      "stations": [
+        {
+          "location_id": 135,
+          "name": "Prabadang Rehabiltation Center",
+          "latitude": 13.664087,
+          "longitude": 100.543436,
+          "distance_meters": 11151.98701939,
+          "pm25_sensor_id": 5077838,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 701,
+          "name": "Sukhothai Thammathirat Open University",
+          "latitude": 13.907861,
+          "longitude": 100.535641,
+          "distance_meters": 17162.85951788,
+          "pm25_sensor_id": 1304255,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 906,
+          "name": "Residence for Dept. of Mineral Resources",
+          "latitude": 13.652141,
+          "longitude": 100.531805,
+          "distance_meters": 11972.14661496,
+          "pm25_sensor_id": 1304207,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2167,
+          "name": "Highway District",
+          "latitude": 13.7054879,
+          "longitude": 100.315622,
+          "distance_meters": 20906.73433069,
+          "pm25_sensor_id": 1304205,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 2352,
+          "name": "Thonburi Power Sub-Station",
+          "latitude": 13.727622,
+          "longitude": 100.486568,
+          "distance_meters": 3575.03305141,
+          "pm25_sensor_id": 5077771,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 2375,
+          "name": "Bodindecha Sing Singhaseni School",
+          "latitude": 13.769634,
+          "longitude": 100.614567,
+          "distance_meters": 12283.95769814,
+          "pm25_sensor_id": 1304120,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225568,
+          "name": "Bang Khen District Office, Bangkok",
+          "latitude": 13.873603,
+          "longitude": 100.595839,
+          "distance_meters": 16486.64379995,
+          "pm25_sensor_id": 1304254,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225571,
+          "name": "Bang Khun Thian District Office, Bangkok",
+          "latitude": 13.659908,
+          "longitude": 100.435902,
+          "distance_meters": 12827.36815439,
+          "pm25_sensor_id": 1304176,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225572,
+          "name": "Kasertsart University",
+          "latitude": 13.839923,
+          "longitude": 100.575632,
+          "distance_meters": 12220.0337828,
+          "pm25_sensor_id": 1304409,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 225574,
+          "name": "Phra Kanong District Office,  Bangkok",
+          "latitude": 13.691511,
+          "longitude": 100.61457,
+          "distance_meters": 14147.69914476,
+          "pm25_sensor_id": 1304286,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225575,
+          "name": "Bangkok Noi Train Police Station",
+          "latitude": 13.759619,
+          "longitude": 100.481137,
+          "distance_meters": 2264.5924191,
+          "pm25_sensor_id": 1304403,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225577,
+          "name": "Bank of Ayuthaya Head Office Yan Nawa, Bangkok",
+          "latitude": 13.679226,
+          "longitude": 100.54687,
+          "distance_meters": 9822.36248074,
+          "pm25_sensor_id": 1304381,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225580,
+          "name": "National Housing Authority Klongchan",
+          "latitude": 13.779873,
+          "longitude": 100.646009,
+          "distance_meters": 15811.54710178,
+          "pm25_sensor_id": 1304524,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225582,
+          "name": "Khlong Toei District Office, Bangkok",
+          "latitude": 13.708488,
+          "longitude": 100.583747,
+          "distance_meters": 10321.73213656,
+          "pm25_sensor_id": 1304071,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225590,
+          "name": "Sai Mai District Office, Bangkok",
+          "latitude": 13.896035,
+          "longitude": 100.660628,
+          "distance_meters": 23105.7465638,
+          "pm25_sensor_id": 1304153,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225591,
+          "name": "Ladphrao District Office, Bangkok",
+          "latitude": 13.803587,
+          "longitude": 100.607535,
+          "distance_meters": 12573.84603142,
+          "pm25_sensor_id": 1304377,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225593,
+          "name": "Big C Supercenter Bang Na",
+          "latitude": 13.667987,
+          "longitude": 100.635313,
+          "distance_meters": 17436.42311489,
+          "pm25_sensor_id": 1304057,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225595,
+          "name": "Bang Bon 5 Market",
+          "latitude": 13.639165,
+          "longitude": 100.372958,
+          "distance_meters": 19031.42435167,
+          "pm25_sensor_id": 1304064,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225596,
+          "name": "Sathon District Office, Bangkok",
+          "latitude": 13.707763,
+          "longitude": 100.526787,
+          "distance_meters": 6011.69266733,
+          "pm25_sensor_id": 1304091,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225599,
+          "name": "Bangrak Lovely Plaza",
+          "latitude": 13.726136,
+          "longitude": 100.528055,
+          "distance_meters": 4381.83288896,
+          "pm25_sensor_id": 1304306,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225604,
+          "name": "Seacon Square",
+          "latitude": 13.695561,
+          "longitude": 100.647615,
+          "distance_meters": 17143.42755129,
+          "pm25_sensor_id": 1304378,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225610,
+          "name": "Bueng Kum District Office, Bangkok",
+          "latitude": 13.785212,
+          "longitude": 100.669183,
+          "distance_meters": 18381.29945213,
+          "pm25_sensor_id": 1304211,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225612,
+          "name": "Bansomdejchaopraya Rajabhat University",
+          "latitude": 13.732846,
+          "longitude": 100.487662,
+          "distance_meters": 3011.87899837,
+          "pm25_sensor_id": 1304328,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 225614,
+          "name": "Tha phra Intersection",
+          "latitude": 13.729431,
+          "longitude": 100.474373,
+          "distance_meters": 4199.5222568,
+          "pm25_sensor_id": 1305020,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225617,
+          "name": "Suan Luang District Office, Bangkok",
+          "latitude": 13.731051,
+          "longitude": 100.651705,
+          "distance_meters": 16451.52482035,
+          "pm25_sensor_id": 1304343,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225619,
+          "name": "Don Mueng District Office, Bangkok",
+          "latitude": 13.910986,
+          "longitude": 100.594877,
+          "distance_meters": 19853.21787599,
+          "pm25_sensor_id": 1304237,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225621,
+          "name": "Thon Buri Market Sanam Luang 2",
+          "latitude": 13.746257,
+          "longitude": 100.355099,
+          "distance_meters": 15904.45187949,
+          "pm25_sensor_id": 1304323,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225622,
+          "name": "Huai Khwang District Office, Bangkok",
+          "latitude": 13.77682,
+          "longitude": 100.579543,
+          "distance_meters": 8708.43052536,
+          "pm25_sensor_id": 1304203,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225624,
+          "name": "Odeon Circus",
+          "latitude": 13.737136,
+          "longitude": 100.512734,
+          "distance_meters": 2427.71851724,
+          "pm25_sensor_id": 1304435,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225629,
+          "name": "Department of Disease Control",
+          "latitude": 13.852778,
+          "longitude": 100.529444,
+          "distance_meters": 11084.68504829,
+          "pm25_sensor_id": 1304077,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 225631,
+          "name": "National Economic and Social Development Council Office",
+          "latitude": 13.756281,
+          "longitude": 100.514267,
+          "distance_meters": 1348.26866269,
+          "pm25_sensor_id": 1304293,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225632,
+          "name": "Chomthong District Office, Bangkok",
+          "latitude": 13.677757,
+          "longitude": 100.483861,
+          "distance_meters": 8903.74296934,
+          "pm25_sensor_id": 1304130,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225633,
+          "name": "Siam University",
+          "latitude": 13.718689,
+          "longitude": 100.45391,
+          "distance_meters": 6644.03534106,
+          "pm25_sensor_id": 1304192,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225634,
+          "name": "Rat Burana District Office,  Bangkok",
+          "latitude": 13.6821364,
+          "longitude": 100.5060513,
+          "distance_meters": 8218.09528657,
+          "pm25_sensor_id": 1304054,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225635,
+          "name": "Wang Thonglang District Office, Bangkok",
+          "latitude": 13.778981,
+          "longitude": 100.622294,
+          "distance_meters": 13269.84384304,
+          "pm25_sensor_id": 1304123,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225637,
+          "name": "South Bangkok Power Plant",
+          "latitude": 13.618,
+          "longitude": 100.5562,
+          "distance_meters": 16393.70351186,
+          "pm25_sensor_id": 1304404,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 225638,
+          "name": "Samyan Mitrtown",
+          "latitude": 13.733136,
+          "longitude": 100.52829,
+          "distance_meters": 3843.93869569,
+          "pm25_sensor_id": 1304216,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225640,
+          "name": "Library under King Taksin Bridge",
+          "latitude": 13.719705,
+          "longitude": 100.508782,
+          "distance_meters": 4118.5774678,
+          "pm25_sensor_id": 1304353,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225641,
+          "name": "Din Dang, Bangkok",
+          "latitude": 13.7619223,
+          "longitude": 100.558606,
+          "distance_meters": 6174.72892312,
+          "pm25_sensor_id": 1304357,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225642,
+          "name": "Bang Phlat District Office, Bangkok",
+          "latitude": 13.793965,
+          "longitude": 100.504956,
+          "distance_meters": 4181.10436187,
+          "pm25_sensor_id": 1304146,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225647,
+          "name": "Phra Nakhon District Office, Bangkok",
+          "latitude": 13.76415,
+          "longitude": 100.499077,
+          "distance_meters": 917.06740454,
+          "pm25_sensor_id": 1304340,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225650,
+          "name": "The Government Public Relations Department",
+          "latitude": 13.783185,
+          "longitude": 100.540489,
+          "distance_meters": 5133.43775245,
+          "pm25_sensor_id": 1304152,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 225651,
+          "name": "Saphan Sung District Office, Bangkok",
+          "latitude": 13.768892,
+          "longitude": 100.685743,
+          "distance_meters": 19941.05056975,
+          "pm25_sensor_id": 1304179,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225656,
+          "name": "Bang Sue District Office, Bangkok",
+          "latitude": 13.809596,
+          "longitude": 100.537883,
+          "distance_meters": 7070.58984477,
+          "pm25_sensor_id": 1304256,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225667,
+          "name": "Mahaisawan Intersection",
+          "latitude": 13.70515,
+          "longitude": 100.48465,
+          "distance_meters": 5955.32221733,
+          "pm25_sensor_id": 1304114,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225668,
+          "name": "Bang Kapi District Office, Bangkok",
+          "latitude": 13.766478,
+          "longitude": 100.647785,
+          "distance_meters": 15827.58682775,
+          "pm25_sensor_id": 1304426,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225671,
+          "name": "Khlong Sam Wa District Office, Bangkok",
+          "latitude": 13.859911,
+          "longitude": 100.704002,
+          "distance_meters": 24685.6982783,
+          "pm25_sensor_id": 1304229,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225672,
+          "name": "Suan Sayam-Ram Intra Intersection",
+          "latitude": 13.813844,
+          "longitude": 100.686594,
+          "distance_meters": 20972.14074045,
+          "pm25_sensor_id": 1304078,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225677,
+          "name": "Lak Si District Office, Bangkok",
+          "latitude": 13.887395,
+          "longitude": 100.579247,
+          "distance_meters": 16747.52860965,
+          "pm25_sensor_id": 1304185,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225678,
+          "name": "Bang Khae District Office, Bangkok",
+          "latitude": 13.696314,
+          "longitude": 100.409049,
+          "distance_meters": 12028.56564473,
+          "pm25_sensor_id": 1304073,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225679,
+          "name": "Dusit District Office, Bangkok",
+          "latitude": 13.776664,
+          "longitude": 100.520982,
+          "distance_meters": 3062.53910777,
+          "pm25_sensor_id": 1304309,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225681,
+          "name": "Soi Sukhumwit 63 Roadside Wattana, Bangkok",
+          "latitude": 13.722096,
+          "longitude": 100.584559,
+          "distance_meters": 9717.85731468,
+          "pm25_sensor_id": 1304248,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225682,
+          "name": "King Mongkut's University of Technology Thonburi",
+          "latitude": 13.651004,
+          "longitude": 100.496673,
+          "distance_meters": 11662.78702643,
+          "pm25_sensor_id": 1304111,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225684,
+          "name": "Army Apartment Sam Sen",
+          "latitude": 13.783554,
+          "longitude": 100.5344645,
+          "distance_meters": 4644.31180637,
+          "pm25_sensor_id": 1304399,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225688,
+          "name": "Ratchathewi District Office, Bangkok",
+          "latitude": 13.7590851,
+          "longitude": 100.5345788,
+          "distance_meters": 3558.27040561,
+          "pm25_sensor_id": 1304305,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225689,
+          "name": "Phutthamonthon 1 - Borommaratchachonnani Intersection",
+          "latitude": 13.780778,
+          "longitude": 100.426727,
+          "distance_meters": 8558.27452794,
+          "pm25_sensor_id": 1304065,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 225691,
+          "name": "Ma Charean Roadside, Petcha Kasem 8, Nong Khaem",
+          "latitude": 13.705582,
+          "longitude": 100.343164,
+          "distance_meters": 18052.08080395,
+          "pm25_sensor_id": 1304326,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        },
+        {
+          "location_id": 368390,
+          "name": "Thawee Wanarom Park",
+          "latitude": 13.7435329,
+          "longitude": 100.3526893,
+          "distance_meters": 16188.03484688,
+          "pm25_sensor_id": 2076218,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368391,
+          "name": "Suan Luang Rama IX",
+          "latitude": 13.6881393,
+          "longitude": 100.6579657,
+          "distance_meters": 18498.18668213,
+          "pm25_sensor_id": 2076229,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368392,
+          "name": "Ramintra Sports Park",
+          "latitude": 13.8778763,
+          "longitude": 100.6207085,
+          "distance_meters": 18606.72793316,
+          "pm25_sensor_id": 2076223,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368393,
+          "name": "Rommani Thungsikan Park",
+          "latitude": 13.9288678,
+          "longitude": 100.5684666,
+          "distance_meters": 20407.53690473,
+          "pm25_sensor_id": 2076221,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368394,
+          "name": "Lumpini park",
+          "latitude": 13.732225,
+          "longitude": 100.5448381,
+          "distance_meters": 5362.89761286,
+          "pm25_sensor_id": 2076227,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368395,
+          "name": "Thonburirom Park",
+          "latitude": 13.6502295,
+          "longitude": 100.4909771,
+          "distance_meters": 11793.53308677,
+          "pm25_sensor_id": 2076215,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368396,
+          "name": "Queen Sirikit Park",
+          "latitude": 13.8055472,
+          "longitude": 100.5488338,
+          "distance_meters": 7453.49958731,
+          "pm25_sensor_id": 2076225,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368397,
+          "name": "Rama VIII Park",
+          "latitude": 13.7693437,
+          "longitude": 100.4945337,
+          "distance_meters": 1643.19191408,
+          "pm25_sensor_id": 2076216,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368399,
+          "name": "Benjakitti Park",
+          "latitude": 13.7328791,
+          "longitude": 100.5600172,
+          "distance_meters": 6808.67547599,
+          "pm25_sensor_id": 2076232,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368402,
+          "name": "Serithai Park",
+          "latitude": 13.7855673,
+          "longitude": 100.6733359,
+          "distance_meters": 18830.41078015,
+          "pm25_sensor_id": 2076231,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368403,
+          "name": "Chatuchak Park",
+          "latitude": 13.802546,
+          "longitude": 100.5509191,
+          "distance_meters": 7375.06042564,
+          "pm25_sensor_id": 2076226,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368404,
+          "name": "60th Anniversary of Queen Sirikit Park ,Kheha Romklao Road, Lat Krabang, Bangkok",
+          "latitude": 13.7631141,
+          "longitude": 100.7302101,
+          "distance_meters": 24712.97977276,
+          "pm25_sensor_id": 2076214,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368405,
+          "name": "Bang Khae Phirom Park",
+          "latitude": 13.6863478,
+          "longitude": 100.3844036,
+          "distance_meters": 14870.57805314,
+          "pm25_sensor_id": 2076222,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368406,
+          "name": "80th Anniversary Commemoration Park",
+          "latitude": 13.7716446,
+          "longitude": 100.4681128,
+          "distance_meters": 4019.19321997,
+          "pm25_sensor_id": 2076224,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368407,
+          "name": "Wacchirabenchatat Park",
+          "latitude": 13.8118516,
+          "longitude": 100.5535825,
+          "distance_meters": 8314.33677845,
+          "pm25_sensor_id": 2076220,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 368485,
+          "name": "Benchasiri Park",
+          "latitude": 13.7304916,
+          "longitude": 100.5684634,
+          "distance_meters": 7754.66206047,
+          "pm25_sensor_id": 2076618,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 6262229,
+          "name": "Public Park to commemorate the sixth anniversary of His Majesty the King",
+          "latitude": 13.685524189587932,
+          "longitude": 100.51830028147444,
+          "distance_meters": 8031.22088538,
+          "pm25_sensor_id": 15611068,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "region": "Southeast Asia",
+      "coordinates": {
+        "latitude": 21.0278,
+        "longitude": 105.8342
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 1,
+      "stations": [
+        {
+          "location_id": 4946812,
+          "name": "C\u00f4ng vi\u00ean Nh\u00e2n Ch\u00ednh - Khu\u1ea5t Duy Ti\u1ebfn",
+          "latitude": 21.0031,
+          "longitude": 105.7947,
+          "distance_meters": 4933.68583876,
+          "pm25_sensor_id": 13502151,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "London",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "coordinates": {
+        "latitude": 51.5074,
+        "longitude": -0.1278
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 17,
+      "stations": [
+        {
+          "location_id": 157,
+          "name": "Bexley - Slade Green",
+          "latitude": 51.4659832746662,
+          "longitude": 0.184877126994369,
+          "distance_meters": 22202.20100033,
+          "pm25_sensor_id": 254,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225713,
+          "name": "Brent - ARK Franklin Primary Academy",
+          "latitude": 51.5324054617809,
+          "longitude": -0.217718908639377,
+          "distance_meters": 6833.27407828,
+          "pm25_sensor_id": 6933605,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225719,
+          "name": "Brent - John Keble Primary School",
+          "latitude": 51.537799,
+          "longitude": -0.247793,
+          "distance_meters": 8988.80772392,
+          "pm25_sensor_id": 6955371,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225723,
+          "name": "Brent - Ikea",
+          "latitude": 51.552476,
+          "longitude": -0.258089,
+          "distance_meters": 10339.15146082,
+          "pm25_sensor_id": 1304516,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225747,
+          "name": "Greenwich - A206 Burrage Grove",
+          "latitude": 51.490532,
+          "longitude": 0.074003,
+          "distance_meters": 14138.72168904,
+          "pm25_sensor_id": 1304721,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225751,
+          "name": "Greenwich - Plumstead High Street",
+          "latitude": 51.486957,
+          "longitude": 0.095111,
+          "distance_meters": 15646.20158379,
+          "pm25_sensor_id": 1304607,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225767,
+          "name": "Lambeth - Brixton Road",
+          "latitude": 51.464113541162,
+          "longitude": -0.11458102695123,
+          "distance_meters": 4902.69920375,
+          "pm25_sensor_id": 1666368,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225773,
+          "name": "Merton - Merton Road",
+          "latitude": 51.4161384794862,
+          "longitude": -0.192230805042824,
+          "distance_meters": 11097.05056491,
+          "pm25_sensor_id": 12716244,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225796,
+          "name": "Greenwich - Falconwood",
+          "latitude": 51.4563,
+          "longitude": 0.085606,
+          "distance_meters": 15877.65166525,
+          "pm25_sensor_id": 1304722,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225803,
+          "name": "Lewisham - Honor Oak Park",
+          "latitude": 51.4496728960354,
+          "longitude": -0.0374153592115306,
+          "distance_meters": 8982.1502897,
+          "pm25_sensor_id": 1304734,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225805,
+          "name": "Lavender Hill",
+          "latitude": 51.4636903568111,
+          "longitude": -0.166713485994806,
+          "distance_meters": 5563.75746674,
+          "pm25_sensor_id": 11268004,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225839,
+          "name": "Wandsworth - Battersea",
+          "latitude": 51.4794395281222,
+          "longitude": -0.141786953606306,
+          "distance_meters": 3258.95824157,
+          "pm25_sensor_id": 10416144,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225850,
+          "name": "Wandsworth - Tooting High Street",
+          "latitude": 51.429331,
+          "longitude": -0.166524,
+          "distance_meters": 9093.0136499,
+          "pm25_sensor_id": 12098616,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 225851,
+          "name": "Wandsworth - Putney",
+          "latitude": 51.4650325059122,
+          "longitude": -0.215824580947572,
+          "distance_meters": 7720.3533703,
+          "pm25_sensor_id": 10975087,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 3394242,
+          "name": "Richmond Upon Thames - Richmond",
+          "latitude": 51.4638976490621,
+          "longitude": -0.301685013378926,
+          "distance_meters": 13012.08214343,
+          "pm25_sensor_id": 12151587,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 4010224,
+          "name": "Merton - Mitcham",
+          "latitude": 51.4055473441872,
+          "longitude": -0.164596893540707,
+          "distance_meters": 11616.86817906,
+          "pm25_sensor_id": 12736690,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 5738876,
+          "name": "Kensington and Chelsea - Station Walk",
+          "latitude": 51.5140519844289,
+          "longitude": -0.216532947379263,
+          "distance_meters": 6204.51249975,
+          "pm25_sensor_id": 14124221,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "New York",
+      "country": "United States",
+      "region": "North America",
+      "coordinates": {
+        "latitude": 40.7128,
+        "longitude": -74.006
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 14,
+      "stations": [
+        {
+          "location_id": 384,
+          "name": "CCNY",
+          "latitude": 40.8197,
+          "longitude": -73.9481,
+          "distance_meters": 12838.35149267,
+          "pm25_sensor_id": 673,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 625,
+          "name": "Manhattan/IS143",
+          "latitude": 40.8492,
+          "longitude": -73.9319,
+          "distance_meters": 16387.8610642,
+          "pm25_sensor_id": 1097,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 626,
+          "name": "Bronx - IS52",
+          "latitude": 40.816101,
+          "longitude": -73.902199,
+          "distance_meters": 14436.37757131,
+          "pm25_sensor_id": 1102,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 628,
+          "name": "Maspeth",
+          "latitude": 40.7269,
+          "longitude": -73.8933,
+          "distance_meters": 9649.9470164,
+          "pm25_sensor_id": 1103,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 631,
+          "name": "Queens",
+          "latitude": 40.7375,
+          "longitude": -73.8244,
+          "distance_meters": 15585.49988562,
+          "pm25_sensor_id": 1152,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 648,
+          "name": "Bklyn - PS 314",
+          "latitude": 40.641819,
+          "longitude": -74.018707,
+          "distance_meters": 7955.14843457,
+          "pm25_sensor_id": 1128,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 665,
+          "name": "Bronx - IS74",
+          "latitude": 40.814701,
+          "longitude": -73.886703,
+          "distance_meters": 15149.73630937,
+          "pm25_sensor_id": 1146,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 857,
+          "name": "Fort Lee Near Road",
+          "latitude": 40.85355,
+          "longitude": -73.9661,
+          "distance_meters": 15988.99186431,
+          "pm25_sensor_id": 1534,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 928,
+          "name": "Jersey City FH",
+          "latitude": 40.725452,
+          "longitude": -74.052292,
+          "distance_meters": 4155.96405874,
+          "pm25_sensor_id": 5077566,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 971,
+          "name": "Elizabeth Trailer",
+          "latitude": 40.641441,
+          "longitude": -74.208366,
+          "distance_meters": 18854.93287882,
+          "pm25_sensor_id": 1758,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 8749,
+          "name": "Queens Near-road",
+          "latitude": 40.739264,
+          "longitude": -73.817694,
+          "distance_meters": 16177.7408524,
+          "pm25_sensor_id": 25520,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 387315,
+          "name": "Union City High Scho",
+          "latitude": 40.770908,
+          "longitude": -74.036218,
+          "distance_meters": 6939.25133902,
+          "pm25_sensor_id": 2165515,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 496096,
+          "name": "Port Richmond",
+          "latitude": 40.63306,
+          "longitude": -74.137156,
+          "distance_meters": 14190.84863949,
+          "pm25_sensor_id": 2780575,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 6434257,
+          "name": "Newark Chestnut",
+          "latitude": 40.72736,
+          "longitude": -74.17447,
+          "distance_meters": 14325.58564708,
+          "pm25_sensor_id": 16848861,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        }
+      ]
+    },
+    {
+      "city": "Los Angeles",
+      "country": "United States",
+      "region": "North America",
+      "coordinates": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "search_radius_meters": 25000,
+      "eligible_station_count": 4,
+      "stations": [
+        {
+          "location_id": 1948,
+          "name": "Compton",
+          "latitude": 33.9014,
+          "longitude": -118.205,
+          "distance_meters": 17105.06534566,
+          "pm25_sensor_id": 25551,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 7936,
+          "name": "Los Angeles - N. Mai",
+          "latitude": 34.066429,
+          "longitude": -118.226755,
+          "distance_meters": 2222.24721458,
+          "pm25_sensor_id": 25196,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        },
+        {
+          "location_id": 8236,
+          "name": "North Holywood",
+          "latitude": 34.181977,
+          "longitude": -118.363036,
+          "distance_meters": 18122.96605281,
+          "pm25_sensor_id": 24000,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T13:00:00Z"
+        },
+        {
+          "location_id": 6136584,
+          "name": "EBAM-14",
+          "latitude": 34.01027,
+          "longitude": -118.06861,
+          "distance_meters": 16825.33349912,
+          "pm25_sensor_id": 14679598,
+          "unit": "\u00b5g/m\u00b3",
+          "latest_measured_at_utc": "2026-12-18T14:00:00Z"
+        }
+      ]
+    }
+  ]
+}

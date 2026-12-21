@@ -1,0 +1,54 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "8000"
+    environment:
+      OPENAQ_API_KEY: ${OPENAQ_API_KEY:-}
+      OPENAQ_BASE_URL: ${OPENAQ_BASE_URL:-https://api.openaq.org/v3}
+      OPENAQ_TIMEOUT_SECONDS: ${OPENAQ_TIMEOUT_SECONDS:-10.0}
+      STALE_THRESHOLD_MINUTES: ${STALE_THRESHOLD_MINUTES:-180}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+      LEADERBOARD_DB_PATH: /data/aerodose.db
+      CAMS_DB_PATH: /data/cams_meta.db
+      CAMS_DATA_DIR: /data/cams
+      CAMS_STALE_HOURS: ${CAMS_STALE_HOURS:-36}
+    volumes:
+      - aerodose-data:/data
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ""
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  cams-worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.worker
+    profiles:
+      - worker
+    environment:
+      CAMS_DB_PATH: /data/cams_meta.db
+      CAMS_DATA_DIR: /data/cams
+      CAMS_LEAD_HOURS_MAX: ${CAMS_LEAD_HOURS_MAX:-24}
+      CAMS_PUBLICATION_DELAY_HOURS: ${CAMS_PUBLICATION_DELAY_HOURS:-12}
+      CAMS_RETENTION_DAYS: ${CAMS_RETENTION_DAYS:-7}
+      CDSAPI_URL: ${CDSAPI_URL:-https://ads.atmosphere.copernicus.eu/api}
+      CDSAPI_KEY: ${CDSAPI_KEY:-}
+    volumes:
+      - aerodose-data:/data
+    command: ["python", "scripts/ingest_cams.py", "--auto-latest"]
+
+volumes:
+  aerodose-data:
+    name: aerodose-data

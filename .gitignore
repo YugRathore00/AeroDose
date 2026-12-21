@@ -1,0 +1,36 @@
+# Environment secrets (never commit)
+.env
+.env.*
+!.env.example
+!.env.docker.example
+.cdsapirc
+.cdsapirc*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+*.lock
+*.nc
+*.zip
+backend/app/data/cams/
+research/**/cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.log
+
+# Unrelated local project
+souvenir-invitation/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

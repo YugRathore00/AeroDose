@@ -1,0 +1,874 @@
+/* Shared styling for Environmental Observatory cards and dedicated views */
+
+/* Focal Homepage Card: Your Air */
+.your-air-focal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.your-air-focal__primary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.your-air-focal__reading {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.your-air-focal__value {
+  font-size: 46px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.your-air-focal__unit {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.your-air-focal__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.your-air-focal__context {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 440px;
+  text-align: right;
+}
+
+.your-air-focal__aqi-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.your-air-focal__status-pill--current {
+  color: var(--status-good);
+  background-color: var(--status-good-bg);
+}
+
+.your-air-focal__status-pill--stale {
+  color: var(--status-moderate);
+  background-color: var(--status-moderate-bg);
+}
+
+.your-air-focal__status-pill--unavailable {
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.your-air-state-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.your-air-state-box--error {
+  border-color: #f0c2be;
+  background-color: var(--status-hazardous-bg);
+  color: var(--status-hazardous);
+}
+
+.your-air-state-box--stale {
+  border-color: var(--border-advisory);
+  background-color: var(--bg-advisory);
+  color: #7c4111;
+}
+
+.your-air-state-box__title {
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.your-air-state-box__text {
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.your-air-retry-btn {
+  align-self: flex-start;
+  padding: 7px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.your-air-retry-btn:hover {
+  background-color: var(--bg-surface);
+}
+
+.your-air-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.your-air-loading-line {
+  height: 16px;
+  border-radius: 6px;
+  background-color: #e6e2d8;
+}
+
+.your-air-loading-line--lg {
+  width: 180px;
+  height: 40px;
+}
+
+.your-air-loading-line--md {
+  width: 70%;
+}
+
+.your-air-focal__summary {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.your-air-focal__meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.your-air-focal__station {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Dedicated Your Air View */
+.air-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.air-detail-tile {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.air-detail-tile__label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.air-detail-tile__value {
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Smog Olympics Leaderboard */
+.smog-scope-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.smog-scope-note__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--accent-primary);
+}
+
+.smog-status-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.smog-status-strip__pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.smog-status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.smog-status-pill--current {
+  color: var(--status-good);
+  background-color: var(--status-good-bg);
+}
+
+.smog-status-pill--stale {
+  color: var(--status-moderate);
+  background-color: var(--status-moderate-bg);
+}
+
+.smog-status-pill--unavailable {
+  color: var(--text-secondary);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.smog-status-strip__time {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.smog-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.smog-section--limited {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.smog-section--unavailable {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.smog-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.smog-section__title {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.smog-section__badge {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background-color: var(--accent-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.smog-section__badge--limited {
+  color: #7c4111;
+  background-color: var(--bg-advisory);
+}
+
+.smog-section__badge--unavailable {
+  color: var(--text-muted);
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.smog-section__note {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.smog-list,
+.smog-sublist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.smog-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1.4fr) minmax(60px, 0.85fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-elevated);
+}
+
+.smog-row__rank {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  background-color: var(--bg-sidebar);
+  color: var(--text-on-dark);
+}
+
+.smog-row__info {
+  min-width: 0;
+}
+
+.smog-row__city {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.smog-row__meta {
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.smog-row__bar-track {
+  height: 6px;
+  border-radius: 999px;
+  background-color: #e7e3da;
+  overflow: hidden;
+}
+
+.smog-row__bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.smog-row__bar-fill--hazardous {
+  background-color: var(--status-hazardous);
+}
+
+.smog-row__bar-fill--poor {
+  background-color: var(--status-poor);
+}
+
+.smog-row__bar-fill--moderate {
+  background-color: var(--status-moderate);
+}
+
+.smog-row__bar-fill--good {
+  background-color: var(--status-good);
+}
+
+.smog-row__values {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.smog-row__pm {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.smog-row__unit {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.smog-row__confidence {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+.smog-subrow {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-elevated);
+}
+
+.smog-subrow--limited {
+  border-left: 3px solid var(--status-moderate);
+}
+
+.smog-subrow--unavailable {
+  background-color: rgba(255, 255, 255, 0.55);
+  border-style: dashed;
+}
+
+.smog-subrow__tag {
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #7c4111;
+  background-color: var(--bg-advisory);
+  border: 1px solid var(--border-advisory);
+}
+
+.smog-subrow__dash {
+  width: 24px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.smog-subrow__reason {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.smog-subrow__status {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+/* Trends Chart */
+.trends-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.trends-granularity {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.trends-period-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.trends-period-btn {
+  padding: 5px 11px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.trends-period-btn:hover {
+  color: var(--text-primary);
+  background-color: rgba(30, 86, 63, 0.08);
+}
+
+.trends-period-btn--active {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.trends-period-btn--active:hover {
+  background-color: var(--accent-primary-hover);
+  color: #ffffff;
+}
+
+.trends-coverage-note {
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-advisory);
+  background-color: var(--bg-advisory);
+  color: #7c4111;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.trends-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.trends-stat {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-subtle);
+}
+
+.trends-stat__label {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.trends-stat__value {
+  margin-top: 3px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.trends-chart-wrap {
+  padding: 14px 14px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-elevated);
+}
+
+.trends-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.trends-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.trends-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.trends-legend__swatch {
+  width: 14px;
+  height: 2px;
+  background-color: var(--accent-chart);
+  display: inline-block;
+}
+
+.trends-legend__swatch--ref {
+  background: transparent;
+  border-top: 2px dashed var(--status-moderate);
+}
+
+/* Homepage Compact Exposure Intro & Advisory Cards */
+.compact-card-copy {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.primary-cta-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.primary-cta-btn:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.primary-cta-btn:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.advisory-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15.5px;
+  font-weight: 650;
+  color: #7c4111;
+}
+
+.advisory-link-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid var(--border-advisory);
+  border-radius: var(--radius-sm);
+  background-color: rgba(255, 255, 255, 0.72);
+  color: #7c4111;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.advisory-link-btn:hover {
+  background-color: #ffffff;
+}
+
+/* Dedicated Exposure Calculator Section */
+.exposure-formula {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-sidebar);
+  color: var(--text-on-dark);
+}
+
+.exposure-formula__label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-on-dark-muted);
+}
+
+.exposure-formula__eq {
+  font-size: 17px;
+  font-weight: 700;
+  color: #8ce0b3;
+}
+
+.exposure-inputs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.exposure-param {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-elevated);
+}
+
+.exposure-param__symbol {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-primary);
+}
+
+.exposure-param__value {
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.exposure-param__desc {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.exposure-result {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--status-demo-border);
+  background-color: var(--accent-soft);
+}
+
+.exposure-result__label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.exposure-result__value {
+  font-size: 28px;
+  font-weight: 750;
+  color: var(--text-primary);
+}
+
+.exposure-disclaimer {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent-primary);
+  background-color: var(--bg-surface-subtle);
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 720px) {
+  .your-air-focal__context {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .air-detail-grid,
+  .trends-stats,
+  .exposure-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .smog-row {
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+  }
+
+  .smog-row__bar-track {
+    display: none;
+  }
+
+  .smog-subrow {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .smog-subrow__tag,
+  .smog-subrow__dash {
+    grid-column: 1 / -1;
+    justify-self: flex-start;
+  }
+}
+
+
+/* Secondary Modelled Regional Air Quality card (Copernicus CAMS Global) */
+.modelled-card {
+  background-color: var(--bg-surface-subtle);
+  border-color: var(--border-strong);
+  border-style: dashed;
+}
+
+.modelled-card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+}
+
+.modelled-card__primary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.modelled-card__value {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.05;
+}
+
+.modelled-card__label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.modelled-card__status-pill--current {
+  color: #334155;
+  background-color: #e2e8f0;
+}
+
+.modelled-card__notes {
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modelled-card__notes-title {
+  font-size: 12px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.modelled-card__notes-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+@media (max-width: 768px) {
+  .modelled-card__body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .modelled-card .your-air-focal__context {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

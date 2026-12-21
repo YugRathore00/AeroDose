@@ -1,0 +1,29 @@
+# Offline CAMS Global ingestion worker image (includes cdsapi, xarray, h5netcdf).
+# Kept separate from Dockerfile so default cloud builds (e.g. Render) stay lightweight.
+
+FROM python:3.13-slim AS worker
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1
+
+WORKDIR /app
+
+RUN groupadd --gid 10001 appuser \
+    && useradd --uid 10001 --gid 10001 --create-home --shell /usr/sbin/nologin appuser \
+    && mkdir -p /data/cams \
+    && chown -R appuser:appuser /data
+
+COPY requirements.txt ./
+RUN pip install -r requirements.txt
+
+COPY --chown=appuser:appuser app ./app
+COPY --chown=appuser:appuser scripts ./scripts
+
+COPY requirements-cams.txt ./
+RUN pip install -r requirements-cams.txt
+
+USER appuser
+
+CMD ["python", "scripts/ingest_cams.py", "--auto-latest"]
