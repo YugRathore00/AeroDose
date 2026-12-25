@@ -1,4 +1,4 @@
-const PHOTON_BASE_URL = 'https://photon.komoot.io';
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
 
 function buildUniqueParts(parts) {
   const seen = new Set();
@@ -63,8 +63,8 @@ function normalizePhotonFeature(feature, index) {
 }
 
 /**
- * Forward location search via Photon (OpenStreetMap data).
- * Kept completely separate from OpenAQ backend integration.
+ * Forward location search via the AeroDose backend geocoding proxy.
+ * Preserves Photon GeoJSON normalization without direct browser requests to Photon.
  */
 export async function searchLocations({ query, limit = 6, signal }) {
   const trimmed = (query || '').trim();
@@ -80,7 +80,7 @@ export async function searchLocations({ query, limit = 6, signal }) {
 
   let response;
   try {
-    response = await fetch(`${PHOTON_BASE_URL}/api/?${params.toString()}`, {
+    response = await fetch(`${API_BASE_URL}/api/geocoding/search?${params.toString()}`, {
       method: 'GET',
       headers: { Accept: 'application/json' },
       signal,
@@ -121,7 +121,7 @@ export async function searchLocations({ query, limit = 6, signal }) {
 }
 
 /**
- * Best-effort reverse geocoding for GPS coordinates via Photon.
+ * Best-effort reverse geocoding for GPS coordinates via the AeroDose backend proxy.
  * Returns a descriptive location name or null if unavailable.
  */
 export async function reverseGeocodeLocation({ lat, lon, signal }) {
@@ -132,7 +132,7 @@ export async function reverseGeocodeLocation({ lat, lon, signal }) {
   });
 
   try {
-    const response = await fetch(`${PHOTON_BASE_URL}/reverse?${params.toString()}`, {
+    const response = await fetch(`${API_BASE_URL}/api/geocoding/reverse?${params.toString()}`, {
       method: 'GET',
       headers: { Accept: 'application/json' },
       signal,
