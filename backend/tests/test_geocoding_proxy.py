@@ -189,11 +189,17 @@ class GeocodingProxyTests(unittest.TestCase):
     def test_upstream_connection_failure_returns_502(self) -> None:
         mock_http = _mock_async_client(get_side_effect=httpx.ConnectError("secret host error"))
 
-        with patch("app.routers.geocoding.httpx.AsyncClient", return_value=mock_http):
+        with (
+            patch("app.routers.geocoding.httpx.AsyncClient", return_value=mock_http),
+            self.assertLogs("app.routers.geocoding", level="WARNING") as log_ctx,
+        ):
             res = self.client.get("/api/geocoding/reverse?lat=12.97&lon=77.59")
 
         self.assertEqual(res.status_code, 502)
         self.assertNotIn("secret host error", res.json()["detail"])
+        combined_logs = "\n".join(log_ctx.output)
+        self.assertIn("ConnectError", combined_logs)
+        self.assertNotIn("secret host error", combined_logs)
 
     def test_upstream_non_success_statuses(self) -> None:
         cases = [(429, 429), (503, 503), (500, 502), (404, 502)]

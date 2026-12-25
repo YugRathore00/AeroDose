@@ -187,7 +187,7 @@ async def _fetch_photon_geojson(url: str, params: dict[str, Any]) -> dict[str, A
             detail="Geocoding service timed out.",
         ) from exc
     except httpx.RequestError as exc:
-        LOGGER.warning("Photon geocoding connection error.")
+        LOGGER.warning("Photon geocoding connection error (%s).", type(exc).__name__)
         raise HTTPException(
             status_code=502,
             detail="Geocoding service is currently unreachable.",
