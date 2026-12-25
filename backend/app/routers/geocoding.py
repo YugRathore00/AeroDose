@@ -172,6 +172,25 @@ def _enforce_rate_limit(request: Request) -> None:
         )
 
 
+def _format_exception_chain(exc: BaseException, max_depth: int = 10) -> str:
+    """Return sanitized exception class names along the cause/context chain."""
+    names: list[str] = []
+    seen: set[int] = set()
+    current: BaseException | None = exc
+
+    while current is not None and len(names) < max_depth:
+        obj_id = id(current)
+        if obj_id in seen:
+            break
+        seen.add(obj_id)
+        names.append(type(current).__name__)
+        current = current.__cause__ if current.__cause__ is not None else current.__context__
+
+    if len(names) <= 1:
+        names.append("unknown")
+    return " -> ".join(names)
+
+
 async def _fetch_photon_geojson(url: str, params: dict[str, Any]) -> dict[str, Any]:
     """Send a GET request to a fixed Photon endpoint and return validated GeoJSON."""
     try:
@@ -187,13 +206,8 @@ async def _fetch_photon_geojson(url: str, params: dict[str, Any]) -> dict[str, A
             detail="Geocoding service timed out.",
         ) from exc
     except httpx.RequestError as exc:
-        cause = exc.__cause__ or exc.__context__
-        cause_name = type(cause).__name__ if cause is not None else "unknown"
-        LOGGER.warning(
-            "Photon geocoding connection error (%s; cause=%s).",
-            type(exc).__name__,
-            cause_name,
-        )
+        chain = _format_exception_chain(exc, max_depth=10)
+        LOGGER.warning("Photon geocoding connection error (chain=%s).", chain)
         raise HTTPException(
             status_code=502,
             detail="Geocoding service is currently unreachable.",

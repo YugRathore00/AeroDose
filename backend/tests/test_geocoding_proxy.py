@@ -25,6 +25,7 @@ from app.routers.geocoding import (
     PHOTON_REVERSE_URL,
     PHOTON_SEARCH_URL,
     _SlidingWindowRateLimiter,
+    _format_exception_chain,
     reset_geocoding_rate_limiter,
 )
 
@@ -198,12 +199,15 @@ class GeocodingProxyTests(unittest.TestCase):
         self.assertEqual(res.status_code, 502)
         self.assertNotIn("secret host error", res.json()["detail"])
         combined_logs = "\n".join(log_ctx.output)
-        self.assertIn("ConnectError; cause=unknown", combined_logs)
+        self.assertIn("chain=ConnectError -> unknown", combined_logs)
         self.assertNotIn("secret host error", combined_logs)
 
-    def test_upstream_connection_failure_logs_cause_class_only(self) -> None:
+    def test_upstream_connection_failure_logs_nested_chain_only(self) -> None:
+        deepest = ConnectionResetError("secret inner detail 1.2.3.4")
+        middle = OSError("secret middle detail")
+        middle.__context__ = deepest
         err = httpx.ConnectError("secret outer error")
-        err.__cause__ = ConnectionResetError("secret inner detail 1.2.3.4")
+        err.__cause__ = middle
         mock_http = _mock_async_client(get_side_effect=err)
 
         with (
@@ -214,10 +218,29 @@ class GeocodingProxyTests(unittest.TestCase):
 
         self.assertEqual(res.status_code, 502)
         combined_logs = "\n".join(log_ctx.output)
-        self.assertIn("ConnectError; cause=ConnectionResetError", combined_logs)
+        self.assertIn("chain=ConnectError -> OSError -> ConnectionResetError", combined_logs)
         self.assertNotIn("secret outer error", combined_logs)
+        self.assertNotIn("secret middle detail", combined_logs)
         self.assertNotIn("secret inner detail", combined_logs)
         self.assertNotIn("1.2.3.4", combined_logs)
+
+    def test_exception_chain_handles_cycles_and_max_depth(self) -> None:
+        a = RuntimeError("secret a")
+        b = ValueError("secret b")
+        a.__cause__ = b
+        b.__cause__ = a
+        self.assertEqual(_format_exception_chain(a), "RuntimeError -> ValueError")
+
+        root = RuntimeError("level 0")
+        current = root
+        for i in range(1, 15):
+            nxt = OSError(f"level {i}")
+            current.__cause__ = nxt
+            current = nxt
+        chain_names = _format_exception_chain(root, max_depth=10).split(" -> ")
+        self.assertEqual(len(chain_names), 10)
+        self.assertEqual(chain_names[0], "RuntimeError")
+        self.assertTrue(all(n == "OSError" for n in chain_names[1:]))
 
     def test_upstream_non_success_statuses(self) -> None:
         cases = [(429, 429), (503, 503), (500, 502), (404, 502)]
