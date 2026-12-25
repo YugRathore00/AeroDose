@@ -198,8 +198,26 @@ class GeocodingProxyTests(unittest.TestCase):
         self.assertEqual(res.status_code, 502)
         self.assertNotIn("secret host error", res.json()["detail"])
         combined_logs = "\n".join(log_ctx.output)
-        self.assertIn("ConnectError", combined_logs)
+        self.assertIn("ConnectError; cause=unknown", combined_logs)
         self.assertNotIn("secret host error", combined_logs)
+
+    def test_upstream_connection_failure_logs_cause_class_only(self) -> None:
+        err = httpx.ConnectError("secret outer error")
+        err.__cause__ = ConnectionResetError("secret inner detail 1.2.3.4")
+        mock_http = _mock_async_client(get_side_effect=err)
+
+        with (
+            patch("app.routers.geocoding.httpx.AsyncClient", return_value=mock_http),
+            self.assertLogs("app.routers.geocoding", level="WARNING") as log_ctx,
+        ):
+            res = self.client.get("/api/geocoding/search?q=Bengaluru")
+
+        self.assertEqual(res.status_code, 502)
+        combined_logs = "\n".join(log_ctx.output)
+        self.assertIn("ConnectError; cause=ConnectionResetError", combined_logs)
+        self.assertNotIn("secret outer error", combined_logs)
+        self.assertNotIn("secret inner detail", combined_logs)
+        self.assertNotIn("1.2.3.4", combined_logs)
 
     def test_upstream_non_success_statuses(self) -> None:
         cases = [(429, 429), (503, 503), (500, 502), (404, 502)]
